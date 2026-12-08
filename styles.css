@@ -154,3 +154,23 @@ footer p { margin: 0; padding-top: 20px; border-top: 1px solid var(--border); }
 @media print {
   .recipe-toggle::details-content { display: contents; content-visibility: visible; }
 }
+/* Dessert nav, on both pages: absolute beside the title, so the first screen keeps its height for the hero photo. */
+.dessert-nav a {
+  position: absolute;
+  top: 22px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 44px;
+  min-height: 44px;
+  font: 400 22px/1 "JetBrains Mono", ui-monospace, monospace;
+  text-decoration: none;
+}
+.dessert-nav a:first-child { left: 16px; }
+.dessert-nav a:last-child { right: 16px; }
+@media (max-width: 480px) {
+  .dessert-nav a { top: 10px; }
+  .dessert-nav a:first-child { left: 4px; }
+  .dessert-nav a:last-child { right: 4px; }
+}
+@media print { .dessert-nav { display: none; } }

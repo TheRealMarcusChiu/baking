@@ -28,6 +28,16 @@ python3 tests/static.py
 
 Checks the exact recipe text, the asset references, the image dimensions and the showcase structure (one closed disclosure, recipe, print and link inside it), using only the Python standard library.
 
+```sh
+python3 tests/cookies.py
+```
+
+Checks `matcha-cookies.html` against the source recipe word for word, the step photos and their sizes, the ← → dessert links on both pages, and that the chiffon page, `showcase.js` and the original CSS are otherwise byte-identical.
+
+## Matcha cookies
+
+`matcha-cookies.html` uses the same showcase pattern and `showcase.js`. Its recipe is Justine Doiron's (Justine Snacks), <https://justinesnacks.com/matcha-cookies/>: the current 2026 recipe card, quoted verbatim, not the 2021 "Old Version" further down that page. `assets/matcha-cookies.webp`, `assets/cookies-wet.webp`, `assets/cookies-dry.webp` and `assets/cookies-dough.webp` are Justine Doiron's photographs from that post, converted to WebP and credited on the page. The site owner authorized using them here; that is not a license to reuse them, and this repository claims no rights to the recipe or the photographs.
+
 ## Source faithfulness
 
 The ingredients, quantities, sequence and portion counts come from the recipe's author and must not be changed or added to. Only typography (°F, ½, ¾) and light readability wording differ from the original. The page deliberately gives no prep time, yield, pan size, oil type, nutrition, doneness test, pan preparation or storage advice, because the recipe gives none.
