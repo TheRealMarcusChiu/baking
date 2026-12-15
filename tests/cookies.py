@@ -12,7 +12,8 @@ sha = lambda data: hashlib.sha256(data.encode() if isinstance(data, str) else da
 INDEX, PAGE, CSS = read("index.html"), read("matcha-cookies.html"), read("styles.css")
 
 SOURCE = "https://justinesnacks.com/matcha-cookies/"
-# Fixture: the current (2026) recipe card of SOURCE, verbatim except the site owner's bake time (source: 10-12 minutes).
+# Fixture: the current (2026) recipe card of SOURCE, verbatim except the site owner's bake time (source: 10-12 minutes)
+# and portion (source: 15 equal balls, about 85 grams each).
 # The page's 2021 "Old Version" is not used.
 INGREDIENTS = [
     "1 cup (226g) unsalted butter",
@@ -36,7 +37,7 @@ METHOD = [
     "In a medium bowl to the side, whisk together 300 grams flour, 30 grams matcha powder, 1 teaspoon kosher salt, "
     "1/2 teaspoon baking soda, and 1 teaspoon baking powder. Add this to the wet ingredients in two batches and mix "
     "into a dough. Fold in 270 grams of white chocolate, reserving about 1/4 cup for toppings.",
-    "Scoop the dough into 15 equal balls, about 85 grams each.",
+    "Scoop the dough into balls, 50 grams each.",
     "Place these in the fridge to chill while you preheat the oven to 350F convection (375°F standard).",
     "When you are ready to bake, place the cookies on a parchment lined baking sheet. Press a few pieces of white "
     "chocolate into each cookie, then bake for 15-17 minutes.",
@@ -157,9 +158,11 @@ assert [clean(i) for i in page.items["method"]] == METHOD, page.items["method"]
 assert sum(t == "ol" for t, a in page.tags) == 1 and sum(t == "li" for t, a in page.tags) == len(INGREDIENTS) + len(METHOD)
 
 text = clean(re.sub(r"<[^>]+>", " ", PAGE)).lower()
-for fact in ["15 cookies", "about 85 grams each", "350°f convection", "375°f standard", "15–17 minutes",
+for fact in ["portion 50 grams each", "350°f convection", "375°f standard", "15–17 minutes",
              "15 minutes on the baking sheet"]:
     assert fact in text, f"summary is missing: {fact}"
+for gone in ["85 grams", "15 cookies", "15 equal balls", "Makes"]:
+    assert gone not in PAGE, f"obsolete portion or yield: {gone}"
 assert "baked 15–17 minutes" in PAGE and not re.search("10[-–]12", PAGE), "bake time must be 15–17 everywhere"
 for word in OLD_2021 + NO_CLAIMS:
     assert word not in text, f"not from the current recipe / no rights claim: {word}"

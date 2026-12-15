@@ -32,11 +32,11 @@ Checks the exact recipe text, the asset references, the image dimensions and the
 python3 tests/cookies.py
 ```
 
-Checks `matcha-cookies.html` against the source recipe word for word (apart from the site owner's bake time), the step photos and their sizes, the ← → dessert links on both pages, and that the chiffon page, `showcase.js` and the original CSS are otherwise byte-identical.
+Checks `matcha-cookies.html` against the source recipe word for word (apart from the site owner's bake time and portion size), the step photos and their sizes, the ← → dessert links on both pages, and that the chiffon page, `showcase.js` and the original CSS are otherwise byte-identical.
 
 ## Matcha cookies
 
-`matcha-cookies.html` uses the same showcase pattern and `showcase.js`. Its recipe is Justine Doiron's (Justine Snacks), <https://justinesnacks.com/matcha-cookies/>: the current 2026 recipe card, quoted verbatim except the bake time, which the site owner changed from 10–12 to 15–17 minutes, not the 2021 "Old Version" further down that page. `assets/matcha-cookies.webp`, `assets/cookies-wet.webp`, `assets/cookies-dry.webp` and `assets/cookies-dough.webp` are Justine Doiron's photographs from that post, converted to WebP and credited on the page. The site owner authorized using them here; that is not a license to reuse them, and this repository claims no rights to the recipe or the photographs.
+`matcha-cookies.html` uses the same showcase pattern and `showcase.js`. Its recipe is Justine Doiron's (Justine Snacks), <https://justinesnacks.com/matcha-cookies/>: the current 2026 recipe card, quoted verbatim except the bake time and portion size, which the site owner changed from 10–12 to 15–17 minutes and from 15 balls of about 85 grams to 50-gram balls (no yield is given), not the 2021 "Old Version" further down that page. `assets/matcha-cookies.webp`, `assets/cookies-wet.webp`, `assets/cookies-dry.webp` and `assets/cookies-dough.webp` are Justine Doiron's photographs from that post, converted to WebP and credited on the page. The site owner authorized using them here; that is not a license to reuse them, and this repository claims no rights to the recipe or the photographs.
 
 ## Source faithfulness
 
