@@ -12,7 +12,8 @@ sha = lambda data: hashlib.sha256(data.encode() if isinstance(data, str) else da
 INDEX, PAGE, CSS = read("index.html"), read("matcha-cookies.html"), read("styles.css")
 
 SOURCE = "https://justinesnacks.com/matcha-cookies/"
-# Fixture: the current (2026) recipe card of SOURCE, verbatim. The page's 2021 "Old Version" is not used.
+# Fixture: the current (2026) recipe card of SOURCE, verbatim except the site owner's bake time (source: 10-12 minutes).
+# The page's 2021 "Old Version" is not used.
 INGREDIENTS = [
     "1 cup (226g) unsalted butter",
     "2 tablespoons (32g) whole milk",
@@ -38,7 +39,7 @@ METHOD = [
     "Scoop the dough into 15 equal balls, about 85 grams each.",
     "Place these in the fridge to chill while you preheat the oven to 350F convection (375°F standard).",
     "When you are ready to bake, place the cookies on a parchment lined baking sheet. Press a few pieces of white "
-    "chocolate into each cookie, then bake for 10-12 minutes.",
+    "chocolate into each cookie, then bake for 15-17 minutes.",
     "When the cookies are done, give the sheet pan a smack on the counter to help them flatten. Let them cool for "
     "15 minutes before transferring off the baking sheet, then enjoy!",
 ]
@@ -156,9 +157,10 @@ assert [clean(i) for i in page.items["method"]] == METHOD, page.items["method"]
 assert sum(t == "ol" for t, a in page.tags) == 1 and sum(t == "li" for t, a in page.tags) == len(INGREDIENTS) + len(METHOD)
 
 text = clean(re.sub(r"<[^>]+>", " ", PAGE)).lower()
-for fact in ["15 cookies", "about 85 grams each", "350°f convection", "375°f standard", "10–12 minutes",
+for fact in ["15 cookies", "about 85 grams each", "350°f convection", "375°f standard", "15–17 minutes",
              "15 minutes on the baking sheet"]:
     assert fact in text, f"summary is missing: {fact}"
+assert "baked 15–17 minutes" in PAGE and not re.search("10[-–]12", PAGE), "bake time must be 15–17 everywhere"
 for word in OLD_2021 + NO_CLAIMS:
     assert word not in text, f"not from the current recipe / no rights claim: {word}"
 
