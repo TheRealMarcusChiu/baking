@@ -1,6 +1,6 @@
 # Matcha Chiffon Cake
 
-31 static matcha dessert recipe pages: matcha chiffon cake (`index.html`), matcha cookies, matcha macarons, and 28 recipes from Tasty, Sift & Simmer and Chopstick Chronicles. Plain HTML and CSS plus one small script, no build step, no dependencies, and no third-party requests at runtime. The ← → links beside each title go round one ring of all 31 pages: → from cake to cookies to macarons, then through the 28 others in the order listed on `recipes.html`, and back to cake; ← the other way. `recipes.html` lists every page with its source and author, and each page's recipe controls link to it ("All recipes").
+31 static matcha dessert recipe pages: matcha chiffon cake (`index.html`), matcha cookies, matcha macarons, and 28 recipes from Tasty, Sift & Simmer and Chopstick Chronicles. Plain HTML and CSS plus one small script, no build step, no dependencies, and no third-party requests at runtime. The ← → links beside each title go round one ring of all 31 pages: → from cake to cookies to macarons, then through the 28 others in the order listed on `recipes.html`, and back to cake; ← the other way. `recipes.html` shows every page as an image-only card: a link holding just that page's whole hero photograph, named for screen readers by title, source and author, in a responsive grid. Each page's recipe controls link to it ("All recipes").
 
 ## Showcase
 
@@ -44,7 +44,7 @@ Checks `matcha-macarons.html` against the source recipe word for word (both ingr
 python3 tests/collection.py
 ```
 
-Checks the 28 collected pages against `tests/collection.json`, a normalized copy of each source recipe (title, authors, source link, ingredient and method groups with their headings, notes, summary facts and photo; no upstream HTML): exact text and order, the credited local photo and its size, unique ids, no hidden or click-to-reveal recipe, no unknown tags or remote runtime assets, the full 31-page ← → ring in both directions, the All recipes link on every page, and that `recipes.html` lists all 31 pages. `tests/cookies.py` and `tests/macarons.py` read the ring from the same file.
+Checks the 28 collected pages against `tests/collection.json`, a normalized copy of each source recipe (title, authors, source link, ingredient and method groups with their headings, notes, summary facts and photo; no upstream HTML): exact text and order, the credited local photo and its size, unique ids, no hidden or click-to-reveal recipe, no unknown tags or remote runtime assets, the full 31-page ← → ring in both directions, the All recipes link on every page, and that `recipes.html` has one image-only card per page in ring order, each with its page's own hero photo (src, alt, size), a source-and-author link name and no visible caption. `tests/cookies.py` and `tests/macarons.py` read the ring from the same file.
 
 ## Collected recipes
 

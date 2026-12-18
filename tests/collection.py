@@ -151,11 +151,18 @@ for r in RECIPES:
     assert all(g["items"] for g in r["ingredient_groups"]) and not re.search(r"\bPT\d", json.dumps(r)), r["filename"]
 assert not re.search(r"gluten[- ]free", read("matcha-almond-flour-brownies.html"), re.I), "brownies contain wheat flour"
 
-# Index: all 31 pages in ring order, each labelled with source and author so variants are told apart.
+# Index: all 31 pages in ring order as image-only cards. Each link is named by title, source and author so
+# variants are told apart, and holds only that page's own hero photo; no visible caption text.
 INDEX = read("recipes.html")
-items = re.findall(r'<li><a href="([^"]+)">(.*?)</a><span>(.*?)</span></li>', INDEX)
-assert [(h, html.unescape(t), html.unescape(lab)) for h, t, lab in items] == [
-    (x["filename"], x["title"], x["label"]) for x in RING], items
+items = re.findall(r'<li><a href="([^"]+)" aria-label="([^"]+)"><img [^>]*></a></li>', INDEX)
+assert [(h, html.unescape(n)) for h, n in items] == [(x["filename"], f'{x["title"]}, {x["label"]}') for x in RING], items
+assert len({h for h, _ in items}) == len({n for _, n in items}) == len(RING) == INDEX.count("<li>")
+assert '<ol role="list">' in INDEX and "<span" not in INDEX
+assert not clean(re.sub(r"<[^>]+>", "", INDEX.split("<main>")[1].split("<footer>")[0])), "visible card text"
+for (h, _), card in zip(items, Page(INDEX).imgs):
+    hero = next(a for a in Page(read(h)).imgs if a.get("fetchpriority") == "high")
+    assert card == {**{k: hero[k] for k in ("src", "width", "height", "alt")}, "loading": "lazy", "decoding": "async"}, h
+    assert webp_size(ROOT / card["src"]) == (int(card["width"]), int(card["height"])), h
 assert len({(x["title"], x["label"]) for x in RING}) == len(RING)
 for r, x in zip(RECIPES, RING[3:]):
     assert r["site"] in x["label"], x

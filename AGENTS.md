@@ -9,4 +9,10 @@ Every recipe page, including any added later, follows the showcase pattern of `i
 - It must work with JavaScript off.
 - Keep the `id="recipe"` anchor with an `href="#recipe"` link to it, and the print button.
 
-`python3 tests/static.py` checks this on every root `*.html` page containing `id="recipe"`.
+## Index
+
+`recipes.html` is a static list of image-only cards, one per page in ring order: each a native link with only that page's current hero image (same src, alt, width, height; lazy, async decode), named by `aria-label` as title, source and author. No visible captions. `python3 tests/collection.py` checks this.
+
+## Checks
+
+`python3 tests/static.py` checks the recipe-page rules on every root `*.html` page containing `id="recipe"`.
