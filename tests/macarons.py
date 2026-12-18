@@ -1,5 +1,7 @@
 #!/usr/bin/env python3
 """Dependency-free checks for the matcha macarons page."""
+import html
+import json
 import re
 import struct
 from pathlib import Path
@@ -80,11 +82,16 @@ for credit in [f'<a href="{SOURCE}">', "Daiki Nakagawa", "Spencer Kombol", "Tast
     assert credit in source, credit
 assert "Photo: Tasty" in PAGE.split("<footer>")[1]
 
-# Dessert ring: ← cookies, → cake.
+# Dessert ring, from the collection manifest: ← cookies, → the next page after macarons.
+RING = json.loads((ROOT / "tests/collection.json").read_text(encoding="utf-8"))["ring"]
+i = [x["filename"] for x in RING].index("matcha-macarons.html")
+prev, nxt = RING[i - 1], RING[(i + 1) % len(RING)]
+assert prev["filename"] == "matcha-cookies.html"
 nav = re.search(r'<div class="dessert-nav" role="navigation" aria-label="Desserts">(.*?)</div>', PAGE, re.S)[1]
-assert re.findall(r'<a href="([^"]+)" aria-label="([^"]+)">(.)</a>', nav) == [
-    ("matcha-cookies.html", "Previous dessert: Matcha Cookies", "←"),
-    ("index.html", "Next dessert: Matcha Chiffon Cake", "→")]
+assert [(h, html.unescape(label), arrow) for h, label, arrow in
+        re.findall(r'<a href="([^"]+)" aria-label="([^"]+)">(.)</a>', nav)] == [
+    (prev["filename"], f"Previous dessert: {prev['name']}", "←"),
+    (nxt["filename"], f"Next dessert: {nxt['name']}", "→")]
 
 # Showcase pattern: title, photo, then the recipe, always visible, with JavaScript only for the photo tilt.
 order = [PAGE.index(s) for s in ("<h1>", 'class="dessert-nav"', 'class="hero"', 'href="#recipe"', "window.print()",

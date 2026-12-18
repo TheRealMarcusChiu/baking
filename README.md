@@ -1,10 +1,10 @@
 # Matcha Chiffon Cake
 
-Three static recipe pages, matcha chiffon cake (`index.html`), matcha cookies and matcha macarons: plain HTML and CSS plus one small script, no build step, no dependencies, and no third-party requests at runtime. The ← → links beside each title go round the ring: → from cake to cookies to macarons and back to cake, ← the other way.
+31 static matcha dessert recipe pages: matcha chiffon cake (`index.html`), matcha cookies, matcha macarons, and 28 recipes from Tasty, Sift & Simmer and Chopstick Chronicles. Plain HTML and CSS plus one small script, no build step, no dependencies, and no third-party requests at runtime. The ← → links beside each title go round one ring of all 31 pages: → from cake to cookies to macarons, then through the 28 others in the order listed on `recipes.html`, and back to cake; ← the other way. `recipes.html` lists every page with its source and author, and each page's recipe controls link to it ("All recipes").
 
 ## Showcase
 
-The first screen is the title and the whole original cake photograph; the recipe follows directly below, always visible as you scroll. Links to `#recipe` jump to it, and printing includes the full recipe on one page. Any recipe added later must behave the same way (see `AGENTS.md`).
+The first screen is the title and the whole photograph; the recipe follows directly below, always visible as you scroll. Links to `#recipe` jump to it. Printing leaves out photos and navigation and keeps the recipe, notes and source; the short recipes fit one page, longer ones continue onto further pages. Any recipe added later must behave the same way (see `AGENTS.md`).
 
 `showcase.js` tilts the photograph by at most 6° on each axis (plus up to 12 pixels of shift, in 1000px perspective) as a mouse moves across the window, easing back to rest at the center, when the pointer leaves the window, or when the window loses focus. It is a flat photograph turning slightly in CSS perspective, not a 3D model of the cake: no depth map, WebGL, cropping or recoloring. The photo is loaded and shown first; the motion starts only afterwards. It stays still for touch, coarse pointers and reduced-motion settings, and animation frames run only while the photo is settling after pointer movement, never while idle, hidden or scrolled out of view.
 
@@ -39,6 +39,16 @@ python3 tests/macarons.py
 ```
 
 Checks `matcha-macarons.html` against the source recipe word for word (both ingredient groups and all eight steps), the summary facts, the single credited photo and its size, the source and author attribution, the ← → links, the always-visible recipe, and that every asset is relative and present.
+
+```sh
+python3 tests/collection.py
+```
+
+Checks the 28 collected pages against `tests/collection.json`, a normalized copy of each source recipe (title, authors, source link, ingredient and method groups with their headings, notes, summary facts and photo; no upstream HTML): exact text and order, the credited local photo and its size, unique ids, no hidden or click-to-reveal recipe, no unknown tags or remote runtime assets, the full 31-page ← → ring in both directions, the All recipes link on every page, and that `recipes.html` lists all 31 pages. `tests/cookies.py` and `tests/macarons.py` read the ring from the same file.
+
+## Collected recipes
+
+Each of the 28 pages quotes its source recipe card verbatim (HTML entities decoded and whitespace tidied), keeping its group headings, step order and notes; summary facts are only the source's own yield and times. Every page names the authors, links the source and credits the photo, which is the source's own, converted to WebP in `assets/`. Two notes: the warabi mochi is plain, with matcha only in the optional topping, and the matcha almond flour brownies also contain wheat flour, so they are not gluten-free. This repository claims no rights to these recipes or photographs; `recipes.html` and `tests/collection.json` list every source and author.
 
 ## Matcha cookies
 

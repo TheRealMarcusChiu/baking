@@ -1,8 +1,10 @@
 #!/usr/bin/env python3
 """Dependency-free checks for the matcha cookies page and the dessert nav on both pages."""
 import hashlib
+import json
 import re
 import struct
+from html import unescape
 from html.parser import HTMLParser
 from pathlib import Path
 
@@ -125,16 +127,17 @@ clean = lambda s: " ".join(s.split())
 for name, digest in UNCHANGED.items():
     assert sha((ROOT / name).read_bytes()) == digest, f"changed: {name}"
 
-# Dessert nav: a ring, → goes cake → cookies → macarons → cake and ← the reverse; links are named by destination.
-RING = [("index.html", "Matcha Chiffon Cake"), ("matcha-cookies.html", "Matcha Cookies"),
-        ("matcha-macarons.html", "Matcha Macarons")]
-for i, (name, own) in enumerate(RING):
+# Dessert nav: a ring from the collection manifest, starting cake → cookies → macarons; links are named by destination.
+RING = [(x["filename"], x["name"]) for x in json.loads(read("tests/collection.json"))["ring"]]
+assert [name for name, own in RING[:3]] == ["index.html", "matcha-cookies.html", "matcha-macarons.html"]
+for i, (name, own) in enumerate(RING[:3]):
     html = read(name)
     (prev_href, prev), (next_href, nxt) = RING[i - 1], RING[(i + 1) % len(RING)]
     nav = re.findall(NAV_RE, html, re.S)
     assert len(nav) == 1, own
     assert re.search(r'<header class="masthead">\s*<h1>' + own + r"</h1>\n" + re.escape(nav[0]) + r"</header>", html), own
-    links = re.findall(r'<a href="([^"]+)" aria-label="([^"]+)">(.)</a>', nav[0])
+    links = [(h, unescape(label), arrow) for h, label, arrow in
+             re.findall(r'<a href="([^"]+)" aria-label="([^"]+)">(.)</a>', nav[0])]
     assert links == [(prev_href, f"Previous dessert: {prev}", "←"), (next_href, f"Next dessert: {nxt}", "→")], links
     assert html.index('class="dessert-nav"') < html.index('class="hero"')
 assert re.search(r"\.dessert-nav a \{[^}]*min-width: 44px;[^}]*min-height: 44px;", CSS), "44px dessert nav targets"

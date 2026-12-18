@@ -1,0 +1,1982 @@
+{
+ "ring": [
+  {
+   "filename": "index.html",
+   "title": "Matcha Chiffon Cake",
+   "name": "Matcha Chiffon Cake",
+   "label": "Site owner's recipe"
+  },
+  {
+   "filename": "matcha-cookies.html",
+   "title": "Matcha Cookies",
+   "name": "Matcha Cookies",
+   "label": "Justine Snacks · Justine Doiron"
+  },
+  {
+   "filename": "matcha-macarons.html",
+   "title": "Matcha Macarons",
+   "name": "Matcha Macarons",
+   "label": "Tasty · Daiki Nakagawa and Spencer Kombol"
+  },
+  {
+   "filename": "matcha-layered-cheesecake.html",
+   "title": "Matcha Layered Cheesecake",
+   "label": "Tasty · Spencer Kombol",
+   "name": "Matcha Layered Cheesecake"
+  },
+  {
+   "filename": "matcha-green-tea-swiss-roll.html",
+   "title": "Matcha Green Tea Swiss Roll",
+   "label": "Tasty · Tasty",
+   "name": "Matcha Green Tea Swiss Roll"
+  },
+  {
+   "filename": "matcha-tiramisu.html",
+   "title": "Matcha Tiramisu",
+   "label": "Tasty · Rie McClenny",
+   "name": "Matcha Tiramisu (Tasty)"
+  },
+  {
+   "filename": "matcha-raindrop-cake.html",
+   "title": "Matcha Raindrop Cake",
+   "label": "Tasty · Spencer Kombol",
+   "name": "Matcha Raindrop Cake"
+  },
+  {
+   "filename": "matcha-chia-seed-pudding-tasty.html",
+   "title": "Matcha Chia Seed Pudding",
+   "label": "Tasty · Joey Firoben",
+   "name": "Matcha Chia Seed Pudding (Tasty)"
+  },
+  {
+   "filename": "dairy-free-coconut-matcha-panna-cotta.html",
+   "title": "Dairy-Free Coconut Matcha Panna Cotta",
+   "label": "Tasty · Crystal Hatch and Karlee Rotoly",
+   "name": "Dairy-Free Coconut Matcha Panna Cotta"
+  },
+  {
+   "filename": "healthy-matcha-frozen-yogurt.html",
+   "title": "Healthy Matcha Frozen Yogurt",
+   "label": "Tasty · Mercedes Sandoval",
+   "name": "Healthy Matcha Frozen Yogurt"
+  },
+  {
+   "filename": "green-tea-matcha-nice-cream.html",
+   "title": "Green Tea Matcha Nice Cream",
+   "label": "Tasty · Isabel Castillo",
+   "name": "Green Tea Matcha Nice Cream"
+  },
+  {
+   "filename": "classic-matcha-chiffon-cake.html",
+   "title": "Classic Matcha Chiffon Cake",
+   "label": "Sift & Simmer · Michelle",
+   "name": "Classic Matcha Chiffon Cake"
+  },
+  {
+   "filename": "matcha-swiss-roll-cake.html",
+   "title": "Matcha Swiss Roll Cake",
+   "label": "Sift & Simmer · Michelle",
+   "name": "Matcha Swiss Roll Cake"
+  },
+  {
+   "filename": "matcha-mille-crepe-cake.html",
+   "title": "Matcha Mille Crepe Cake",
+   "label": "Sift & Simmer · Michelle",
+   "name": "Matcha Mille Crepe Cake"
+  },
+  {
+   "filename": "matcha-cotton-cheesecake.html",
+   "title": "Matcha Cotton Cheesecake",
+   "label": "Sift & Simmer · Michelle",
+   "name": "Matcha Cotton Cheesecake"
+  },
+  {
+   "filename": "individual-matcha-tiramisu-cups.html",
+   "title": "Matcha Tiramisu",
+   "label": "Sift & Simmer · Michelle",
+   "name": "Matcha Tiramisu (Sift & Simmer)"
+  },
+  {
+   "filename": "matcha-almond-flour-brownies.html",
+   "title": "Matcha Almond Flour Brownies",
+   "label": "Sift & Simmer · Michelle",
+   "name": "Matcha Almond Flour Brownies"
+  },
+  {
+   "filename": "small-batch-matcha-white-chocolate-chunk-cookies.html",
+   "title": "Small Batch Matcha White Chocolate Chunk Cookies (Makes 4 Chewy Cookies)",
+   "label": "Sift & Simmer · Michelle",
+   "name": "Small Batch Matcha White Chocolate Chunk Cookies (Makes 4 Chewy Cookies)"
+  },
+  {
+   "filename": "matcha-madeleines.html",
+   "title": "Matcha Madeleine 抹茶マドレーヌ",
+   "label": "Chopstick Chronicles · Shihoko Ura",
+   "name": "Matcha Madeleine 抹茶マドレーヌ"
+  },
+  {
+   "filename": "baked-matcha-yuzu-olive-oil-doughnuts.html",
+   "title": "Baked Matcha Yuzu Olive Oil Doughnuts",
+   "label": "Sift & Simmer · Michelle",
+   "name": "Baked Matcha Yuzu Olive Oil Doughnuts"
+  },
+  {
+   "filename": "matcha-brownie-mochi-brochi.html",
+   "title": "Easy Matcha Mochi Brownies (Brochi®)",
+   "label": "Sift & Simmer · Michelle",
+   "name": "Easy Matcha Mochi Brownies (Brochi®)"
+  },
+  {
+   "filename": "matcha-red-bean-mochi.html",
+   "title": "Matcha Red Bean Mochi",
+   "label": "Sift & Simmer · Michelle",
+   "name": "Matcha Red Bean Mochi"
+  },
+  {
+   "filename": "warabi-mochi.html",
+   "title": "Warabi Mochi わらび餅",
+   "label": "Chopstick Chronicles · Shihoko | Chopstick Chronicles",
+   "name": "Warabi Mochi わらび餅"
+  },
+  {
+   "filename": "matcha-ice-cream.html",
+   "title": "No-Churn Matcha Ice Cream",
+   "label": "Sift & Simmer · Michelle",
+   "name": "No-Churn Matcha Ice Cream"
+  },
+  {
+   "filename": "matcha-chia-seed-pudding-sift-and-simmer.html",
+   "title": "Matcha Chia Seed Pudding",
+   "label": "Sift & Simmer · Michelle",
+   "name": "Matcha Chia Seed Pudding (Sift & Simmer)"
+  },
+  {
+   "filename": "matcha-kit-kat-bars-copycat-recipe.html",
+   "title": "Matcha Kit Kat Bars (Copycat Recipe)",
+   "label": "Sift & Simmer · Michelle",
+   "name": "Matcha Kit Kat Bars (Copycat Recipe)"
+  },
+  {
+   "filename": "matcha-tart.html",
+   "title": "Matcha Tart",
+   "label": "Sift & Simmer · Michelle",
+   "name": "Matcha Tart"
+  },
+  {
+   "filename": "matcha-cream-puffs-choux-au-craquelin.html",
+   "title": "Matcha Cream Puffs (Choux au craquelin)",
+   "label": "Sift & Simmer · Michelle",
+   "name": "Matcha Cream Puffs (Choux au craquelin)"
+  },
+  {
+   "filename": "matcha-bingsu-green-tea-shaved-ice-dessert.html",
+   "title": "Matcha Bingsu (Green Tea Shaved Ice Dessert)",
+   "label": "Sift & Simmer · Michelle",
+   "name": "Matcha Bingsu (Green Tea Shaved Ice Dessert)"
+  },
+  {
+   "filename": "oozy-matcha-tang-yuan.html",
+   "title": "Oozy Matcha Tang Yuan (Glutinous Rice Balls)",
+   "label": "Sift & Simmer · Michelle",
+   "name": "Oozy Matcha Tang Yuan (Glutinous Rice Balls)"
+  },
+  {
+   "filename": "mini-pavlova-with-matcha-cream.html",
+   "title": "Mini Pavlova with Matcha Cream",
+   "label": "Sift & Simmer · Michelle",
+   "name": "Mini Pavlova with Matcha Cream"
+  }
+ ],
+ "recipes": [
+  {
+   "filename": "matcha-layered-cheesecake.html",
+   "site": "Tasty",
+   "source_url": "https://tasty.co/recipe/matcha-layered-cheesecake",
+   "title": "Matcha Layered Cheesecake",
+   "authors": [
+    "Spencer Kombol"
+   ],
+   "description": "",
+   "ingredient_groups": [
+    {
+     "name": "",
+     "items": [
+      "1 ½ cups biscuit",
+      "5 ½ tablespoons melted butter",
+      "2 tablespoons milk",
+      "½ tablespoon gelatin powder",
+      "2 tablespoons water",
+      "3 ⅓ cups cream cheese",
+      "⅔ cup sugar",
+      "1 ⅔ cups yogurt",
+      "1 ⅔ cups heavy cream",
+      "2 tablespoons water, hot",
+      "2 tablespoons matcha powder"
+     ]
+    }
+   ],
+   "method_groups": [
+    {
+     "name": "",
+     "steps": [
+      "Put the biscuit in a ziplock bag and crush it finely. Put it in a bowl, add melted butter and milk and mix.",
+      "Place mixture in a 20 cm (7 in) spring-loaded mold and make shape with holding it firmly with your fingers. Put it in a refrigerator and cool it (about 30 minutes).",
+      "Place gelatin in a heat-resistant small dish, add water and let it set.",
+      "Add sugar to the cream cheese and mix well. Put yogurt and Heavy cream and mix well.",
+      "Heat gelatin for about 30 seconds in a 600 W microwave oven and mix thoroughly every fifteen seconds. When the gelatin becomes liquid, filter it into mixture and mix well.",
+      "Divide mixture into two equal parts, add Matcha melted with hot water to one side, and mix well.",
+      "Pour half the amount of white filling into the bottom of the mold, put in a freezer for 15 minutes and solidify.",
+      "Pour half of the filling containing the matcha into the mold and cool for 10 minutes.",
+      "Repeat this until the remaining filling gets set up",
+      "Cool in a refrigerator for about 3 hours.",
+      "Remove the cake from the mold, put it on the dish, sprinkle the tea strainer on the surface and sprinkle matcha.",
+      "Enjoy!"
+     ]
+    }
+   ],
+   "notes": [],
+   "yield": "8 servings",
+   "prep_time": "1 hour",
+   "cook_time": "",
+   "total_time": "4 hours",
+   "image": {
+    "asset": "assets/matcha-layered-cheesecake.webp",
+    "width": 1080,
+    "height": 1080,
+    "alt": "Slice of green-and-white layered matcha cheesecake beside the remaining round cake."
+   }
+  },
+  {
+   "filename": "matcha-green-tea-swiss-roll.html",
+   "site": "Tasty",
+   "source_url": "https://tasty.co/recipe/matcha-green-tea-swiss-roll",
+   "title": "Matcha Green Tea Swiss Roll",
+   "authors": [
+    "Tasty"
+   ],
+   "description": "A light and airy sponge cake flavored with matcha powder, filled with whipped cream and rolled into a spiral shape.",
+   "ingredient_groups": [
+    {
+     "name": "Filling",
+     "items": [
+      "1 ¼ cups milk",
+      "¼ cup cornstarch",
+      "⅓ cup white sugar",
+      "1 teaspoon honey",
+      "½ cup heavy cream",
+      "1 teaspoon vanilla extract"
+     ]
+    },
+    {
+     "name": "Cake",
+     "items": [
+      "⅓ cup white sugar",
+      "3 eggs",
+      "1 tablespoon matcha green tea powder",
+      "2 teaspoons honey",
+      "¼ cup cake flour"
+     ]
+    }
+   ],
+   "method_groups": [
+    {
+     "name": "",
+     "steps": [
+      "Start with the filling. Pour the milk into a small saucepan, and sprinkle over the cornstarch, whisk until combined.",
+      "Next, add the honey and sugar stirring continuously over a low heat. When the milk mixture almost starts to boil it will thicken and get a bit lumpy, don't panic! Just keep stirring until it smooths out. Continue to stir the now thick milk mixture over the heat for an additional 1-2 minutes, to cook out the cornstarch flavor.",
+      "Take off the heat and pour into a bowl or shallow dish. Cover the mixture with cling wrap, pushing it all the way to the top of the custard to prevent a film from forming and chill this in the refrigerator until cold.",
+      "Next, make the cake by combining the sugar, honey, matcha powder, and eggs in a large bowl. Mix until it almost triples in size, is lighter in color, and becomes thick and fluffy. This will take about 7-10 minutes. If you dribble some of the batter on itself it should hold a \"ribbon\" shape for 4-5 seconds.",
+      "Once the batter has reached the correct consistency sift over the cake flour, and gently fold the flour in until all combined.",
+      "Heat your oven to 350˚F (175˚C) and butter your baking sheet. Place a piece of parchment paper (a few inches larger than your baking sheet) onto your baking sheet. Using a rubber scraper (or your hand) push out any bubbles.",
+      "Pour the batter into the prepared baking sheet and bake for 8-10 minutes.",
+      "NOTE: You'll know it's done when the cake is slightly risen, turning just a bit golden, and you can smell it. Also, if you gently press your fingertips on the surface of the cake, and no indentations are left, it's done.",
+      "In a clean bowl, whip the heavy cream with electric beaters until it is thick and pretty stiff, little peaks should form when you lift the beaters.",
+      "Grab your chilled custard from the fridge. Add one tsp of vanilla extract. Take the same beaters and whisk your custard, it will look funny at first, but after a few moments it will become nice and smooth.",
+      "Fold the whipped cream into the custard until they are combined.",
+      "Cool your cake for 2-3 minutes on the baking sheet. Lay a fresh sheet of parchment beside your cake and sprinkle it with powdered sugar.",
+      "Lift the cake with the sides of the parchment onto your table. Flip the cake onto the sugared parchment paper.",
+      "Remove parchment paper from the flipped cake.",
+      "Slather the filling onto your cake.",
+      "Roll it up, using the parchment to help.",
+      "Wrap the whole thing in cling wrap and chill for two hours before slicing.",
+      "Slice into pieces of your desired thickness and serve.",
+      "Enjoy!"
+     ]
+    }
+   ],
+   "notes": [],
+   "yield": "10 servings",
+   "prep_time": "1 hour",
+   "cook_time": "10 minutes",
+   "total_time": "3 hours 10 minutes",
+   "image": {
+    "asset": "assets/matcha-green-tea-swiss-roll.webp",
+    "width": 1080,
+    "height": 1080,
+    "alt": "Slice of green matcha Swiss roll with a white spiral filling on a black plate."
+   }
+  },
+  {
+   "filename": "matcha-tiramisu.html",
+   "site": "Tasty",
+   "source_url": "https://tasty.co/recipe/matcha-tiramisu",
+   "title": "Matcha Tiramisu",
+   "authors": [
+    "Rie McClenny"
+   ],
+   "description": "When I was a student in Osaka, I would often spend weekends in Kyoto, a city known for its delicious matcha, and I’d always treat myself to a matcha dessert. This recipe is inspired by a spectacular matcha tiramisu I ate there at a teahouse called Maccha House. The tiramisu was beautifully presented in individual masu cups (square wooden boxes used for sake), but what I loved most were the textures and flavors: it was so soft and creamy and balanced. The sweetness from the cream complemented the natural bitterness of matcha. I’ve re-created the smooth, airy cream along with a nice, strong matcha base.",
+   "ingredient_groups": [
+    {
+     "name": "",
+     "items": [
+      "2 tablespoons matcha powder, plus 1½ teaspoons, divided",
+      "1 cup hot water",
+      "12 ladyfingers",
+      "2 large eggs, separated",
+      "6 tablespoons sugar, divided",
+      "1 teaspoon brandy or rum",
+      "8 oz mascarpone cheese, cold"
+     ]
+    }
+   ],
+   "method_groups": [
+    {
+     "name": "",
+     "steps": [
+      "Place 2 tablespoons of the matcha in a mug or small shallow bowl. Pour ¼ cup of the hot water into the mug. Using a small whisk or matcha whisk, whisk to dissolve the matcha. Add the remaining ¾ cup hot water. Working one at a time, dip the ladyfingers into the matcha, holding them for 5 seconds to soak. Layer them in a 9-inch round ceramic or glass baking dish. Set aside.",
+      "In a stand mixer fitted with the whisk (or in a bowl with a hand mixer), beat the egg whites until foamy. Set aside.",
+      "In a small saucepan, combine 3 tablespoons of the sugar and 2 tablespoons water. Bring to a boil over medium-high heat and cook until the sugar dissolves and thickens, being careful not to caramelize the sugar, about 5 minutes. If you have a thermometer, the sugar mixture should be between 245° and 248°F (118° and 120°C).",
+      "With the mixer on medium speed, drizzle the hot syrup into the egg whites. Whisk until stiff, glossy peaks form, about 5 minutes. Refrigerate until ready to use.",
+      "Pour 1 inch of water into a medium saucepan and bring to a gentle simmer over medium heat. In a heatproof medium bowl (that can sit over the saucepan without touching the water), whisk together the egg yolks, rum, and remaining 3 tablespoons sugar. Set the bowl over the saucepan and whisk the egg yolk mixture until pale yellow and doubled in volume, about 5 minutes. Remove the bowl from the saucepan and let cool for 5 minutes.",
+      "In a separate medium bowl, whisk the mascarpone cheese to loosen it. Slowly add the warmed egg yolk mixture to the mascarpone cheese. Whisk until smooth. Using a rubber spatula, fold in the whipped egg whites. Mix until smooth and just combined.",
+      "Pour the mascarpone mixture over the ladyfingers. Cover with plastic wrap and refrigerate for 1 hour and up to overnight.",
+      "Dust the top with the remaining 1½ teaspoons matcha before serving.",
+      "Enjoy!"
+     ]
+    }
+   ],
+   "notes": [],
+   "yield": "6 servings",
+   "prep_time": "30 minutes",
+   "cook_time": "1 hour",
+   "total_time": "1 hour 30 minutes",
+   "image": {
+    "asset": "assets/matcha-tiramisu.webp",
+    "width": 1440,
+    "height": 810,
+    "alt": "Matcha-dusted tiramisu in a serving dish with a portion on a dark plate."
+   }
+  },
+  {
+   "filename": "matcha-raindrop-cake.html",
+   "site": "Tasty",
+   "source_url": "https://tasty.co/recipe/matcha-raindrop-cake",
+   "title": "Matcha Raindrop Cake",
+   "authors": [
+    "Spencer Kombol"
+   ],
+   "description": "This delicate and refreshing matcha raindrop cake is a unique treat that's perfect for a hot summer day. The jelly-like texture and subtle matcha flavor make for a delicious and Instagram-worthy dessert.",
+   "ingredient_groups": [
+    {
+     "name": "",
+     "items": [
+      "1 ½ tablespoons agar",
+      "2 ½ teaspoons sugar",
+      "½ teaspoon matcha powder",
+      "1 cup water",
+      "brown sugar syrup",
+      "soybean flour"
+     ]
+    }
+   ],
+   "method_groups": [
+    {
+     "name": "",
+     "steps": [
+      "Put agar, sugar and green tea in the bowl and mix.",
+      "Place water and mixture in a small pan, mix it, and heat on high to a boil.",
+      "Boil it for 2 minutes with a low heat.",
+      "Apply small pan to a bigger pot filled with ice water. chill while mixing for about 3 minutes",
+      "Pour mixture into the round ice ball tray. Put it in the refrigerator for about 1 hour and cool it.",
+      "Gently take it out from the ice tray and put it on a dish",
+      "Pour Brown Sugar Syrup and Soybean Flour to taste.",
+      "Enjoy!"
+     ]
+    }
+   ],
+   "notes": [],
+   "yield": "8 servings",
+   "prep_time": "5 minutes",
+   "cook_time": "2 minutes",
+   "total_time": "1 hour 7 minutes",
+   "image": {
+    "asset": "assets/matcha-raindrop-cake.webp",
+    "width": 1080,
+    "height": 1080,
+    "alt": "Translucent green matcha raindrop cake dusted with powder."
+   }
+  },
+  {
+   "filename": "matcha-chia-seed-pudding-tasty.html",
+   "site": "Tasty",
+   "source_url": "https://tasty.co/recipe/matcha-chia-seed-pudding",
+   "title": "Matcha Chia Seed Pudding",
+   "authors": [
+    "Joey Firoben"
+   ],
+   "description": "Start your day off on the right foot with this matcha chia seed pudding! The earthy flavor of the matcha pairs perfectly with the creaminess of the chia pudding. Plus, it's packed with healthy antioxidants to help power you through your day.",
+   "ingredient_groups": [
+    {
+     "name": "",
+     "items": [
+      "1 cup greek yogurt",
+      "1 cup almond milk",
+      "2 tablespoons honey",
+      "1 teaspoon vanilla extract",
+      "¼ cup chia seeds",
+      "1 tablespoon matcha powder",
+      "chocolate shaving, for topping"
+     ]
+    }
+   ],
+   "method_groups": [
+    {
+     "name": "",
+     "steps": [
+      "In a medium bowl, mix the yogurt, almond milk, vanilla, honey, chia seeds, and matcha powder together until well combined.",
+      "Pour the mixture into an airtight container and refrigerate, covered for 4 hours.",
+      "Spoon the pudding into desired serving dish and top with chocolate shavings and a dusting of matcha powder.",
+      "Enjoy!"
+     ]
+    }
+   ],
+   "notes": [],
+   "yield": "4 servings",
+   "prep_time": "10 minutes",
+   "cook_time": "",
+   "total_time": "40 minutes",
+   "image": {
+    "asset": "assets/matcha-chia-seed-pudding-tasty.webp",
+    "width": 1080,
+    "height": 1080,
+    "alt": "Green matcha chia pudding in a stemmed glass."
+   }
+  },
+  {
+   "filename": "dairy-free-coconut-matcha-panna-cotta.html",
+   "site": "Tasty",
+   "source_url": "https://tasty.co/recipe/dairy-free-coconut-matcha-panna-cotta",
+   "title": "Dairy-Free Coconut Matcha Panna Cotta",
+   "authors": [
+    "Crystal Hatch",
+    "Karlee Rotoly"
+   ],
+   "description": "This dairy-free dessert combines the trendy taste of matcha with the refreshing flavor of coconut. The panna cotta is smooth and silky, and the earthy matcha taste blends perfectly with the tropical taste of coconut.",
+   "ingredient_groups": [
+    {
+     "name": "",
+     "items": [
+      "coconut oil, for greasing",
+      "2 cups coconut cream",
+      "¼ cup cane sugar",
+      "1 tablespoon matcha powder",
+      "½ teaspoon agar agar",
+      "¼ cup hot water",
+      "coconut flake, for garnish"
+     ]
+    }
+   ],
+   "method_groups": [
+    {
+     "name": "",
+     "steps": [
+      "Grease 4 4-ounce (115 g) ramekins with coconut oil and set aside.",
+      "In a medium saucepan over medium-low heat, combine the coconut cream, sugar, and matcha powder. Warm slowly, stirring occasionally, until the sugar is dissolved and the mixture is simmering.",
+      "Add the agar agar to hot water and stir until there are no lumps and the agar agar is fully dissolved.",
+      "Pour the agar mixture into the warm coconut cream and whisk to combine. Increase the heat to medium, bring to a gentle boil, and whisk continuously for 3 minutes, until thickened. Remove from the heat and immediately divide between the greased ramekins.",
+      "Refrigerate for at least 30 minutes. (The agar will set at room temperature, but chilling the panna cotta in the fridge will expedite the process.)",
+      "When ready to serve, use an offset spatula or butter knife to carefully work around the edges of the ramekins to loosen the panna cotta. Invert onto serving plates and garnish with coconut flakes.",
+      "Nutrition - Calories: 329, Total fat: 27 grams, Sodium: 16 mg, Total carbs: 23 grams, Dietary fiber: 7 grams, Sugars: 16 grams, Protein: 3 grams",
+      "Enjoy!"
+     ]
+    }
+   ],
+   "notes": [],
+   "yield": "4 servings",
+   "prep_time": "15 minutes",
+   "cook_time": "10 minutes",
+   "total_time": "55 minutes",
+   "image": {
+    "asset": "assets/dairy-free-coconut-matcha-panna-cotta.webp",
+    "width": 1080,
+    "height": 1080,
+    "alt": "Green coconut matcha panna cotta with coconut flakes and a wafer roll."
+   }
+  },
+  {
+   "filename": "healthy-matcha-frozen-yogurt.html",
+   "site": "Tasty",
+   "source_url": "https://tasty.co/recipe/healthy-matcha-frozen-yogurt",
+   "title": "Healthy Matcha Frozen Yogurt",
+   "authors": [
+    "Mercedes Sandoval"
+   ],
+   "description": "Made with Greek yogurt, matcha powder, and honey, this healthy matcha frozen yogurt is the perfect sweet treat for any occasion.",
+   "ingredient_groups": [
+    {
+     "name": "",
+     "items": [
+      "3 cups greek yogurt",
+      "2 tablespoons pure matcha powder",
+      "¼ cup honey"
+     ]
+    }
+   ],
+   "method_groups": [
+    {
+     "name": "",
+     "steps": [
+      "Combine ingredients into a food processor or high-speed blender, process until consistently green and smooth.",
+      "Pour into a pan and smooth into an even layer.",
+      "Freeze for 2 hours, or until frozen but still a little soft for scooping. (If freezing overnight, cover with a lid or plastic wrap, but let it sit out at room temperature for about 5-10 minutes before scooping).",
+      "Scoop into a bowl and top with your favorite toppings.",
+      "Enjoy!"
+     ]
+    }
+   ],
+   "notes": [],
+   "yield": "4 servings",
+   "prep_time": "10 minutes",
+   "cook_time": "2 hours",
+   "total_time": "2 hours 10 minutes",
+   "image": {
+    "asset": "assets/healthy-matcha-frozen-yogurt.webp",
+    "width": 1080,
+    "height": 1080,
+    "alt": "A scoop of green matcha frozen yogurt in a white bowl."
+   }
+  },
+  {
+   "filename": "green-tea-matcha-nice-cream.html",
+   "site": "Tasty",
+   "source_url": "https://tasty.co/recipe/green-tea-matcha-nice-cream",
+   "title": "Green Tea Matcha Nice Cream",
+   "authors": [
+    "Isabel Castillo"
+   ],
+   "description": "A refreshing and light alternative to traditional ice cream, this vegan version is made with antioxidant-rich matcha powder. The subtle green tea flavor pairs perfectly with the creamy texture.",
+   "ingredient_groups": [
+    {
+     "name": "",
+     "items": [
+      "3 ripe bananas",
+      "⅓ cup almond milk",
+      "½ tablespoon matcha powder",
+      "1 teaspoon agave"
+     ]
+    }
+   ],
+   "method_groups": [
+    {
+     "name": "",
+     "steps": [
+      "Peel and slice the bananas, then freeze overnight.",
+      "Add the frozen bananas, almond milk, matcha powder, and agave to a food processor or blender. Blend until smooth and thick.",
+      "Transfer to a loaf pan and freeze for at least 2 hours.",
+      "Serve topped with matcha powder.",
+      "Enjoy!"
+     ]
+    }
+   ],
+   "notes": [],
+   "yield": "6 servings",
+   "prep_time": "15 minutes",
+   "cook_time": "",
+   "total_time": "14 hours 35 minutes",
+   "image": {
+    "asset": "assets/green-tea-matcha-nice-cream.webp",
+    "width": 1080,
+    "height": 1080,
+    "alt": "Pale green matcha nice cream scooped into a white bowl."
+   }
+  },
+  {
+   "filename": "classic-matcha-chiffon-cake.html",
+   "site": "Sift & Simmer",
+   "source_url": "https://www.siftandsimmer.com/classic-matcha-chiffon-cake/",
+   "title": "Classic Matcha Chiffon Cake",
+   "authors": [
+    "Michelle"
+   ],
+   "description": "This tried and true recipe for Classic Matcha Chiffon Cake is baked in a tube pan and yields a light, spongy cake filled with delicious green tea flavor.",
+   "ingredient_groups": [
+    {
+     "name": "",
+     "items": [
+      "3 egg yolks",
+      "30 g granulated cane sugar",
+      "30 ml vegetable oil",
+      "30 ml whole milk",
+      "½ teaspoon vanilla extract",
+      "8 g matcha powder",
+      "55 g cake flour",
+      "3 egg whites room temperature",
+      "¼ teaspoon cream of tartar",
+      "30 g granulated cane sugar"
+     ]
+    }
+   ],
+   "method_groups": [
+    {
+     "name": "For key visual process photos, refer to the body of the blog post.",
+     "steps": []
+    },
+    {
+     "name": "Make the cake:",
+     "steps": [
+      "Prepare the eggs by separating the egg whites from the egg yolks (cold from the fridge) into two clean bowls.",
+      "Transfer the egg yolks to a large bowl.",
+      "To the egg yolks, whisk together 30g sugar, vegetable oil, milk, vanilla extract (if using).",
+      "Sift matcha powder and cake flour into the egg yolk mixture. Set aside.",
+      "To a clean stand mixer bowl fitted with a wire whisk attachment, add in the egg whites and begin whisking on medium speed until bubbles start to appear.",
+      "Add in cream of tartar (or lemon juice/vinegar), and continue to beat until the mixture is foamy.",
+      "Gradually add in the remaining 30g sugar, and continue to increase the mixer on high speed.",
+      "Whip until the egg whites reach stiff peaks (when the whisk is pulled out, the meringue sticks up and doesn't fall over).",
+      "Take about ⅓rd of the whipped egg white meringue and fold it into the egg yolk batter with a spatula. (This helps to lighten the egg yolk mixture).",
+      "Continue to fold in the rest of the egg white mixture into the egg yolk mixture in two more additions, until incorporated together.",
+      "Be sure not to overfold, or the cake batter will deflate.",
+      "Pour the cake batter from a height into the chiffon cake pan.",
+      "Give the pan a few taps to release any trapped air bubbles.",
+      "Bake at 325F for 30-35 minutes, or until the surface of the cake springs back when lightly pressed."
+     ]
+    },
+    {
+     "name": "Cool and remove the cake from the pan:",
+     "steps": [
+      "Remove the cake from the oven and turn it upside down to cool completely (about 3-4 hours).",
+      "(Depending on your cake pan, you may need to find a bottle with a thin neck to stand it upside down).",
+      "Have a plate ready underneath the cake.",
+      "Once completely cool, use a knife or offset spatula to run it gently around the edges of the cake pan to loosen.",
+      "Remove the cake pan.",
+      "The cake will now be stuck to the tube portion.",
+      "Again, use a knife to gently loosen the cake from the tube portion of the pan.",
+      "The cake should plop out.",
+      "Slice the cake with a sharp serrated knife and serve."
+     ]
+    }
+   ],
+   "notes": [
+    "For accuracy and precision in baking recipes, use weight (metric) measurements when available."
+   ],
+   "yield": "8",
+   "prep_time": "20 minutes",
+   "cook_time": "30 minutes",
+   "total_time": "50 minutes",
+   "image": {
+    "asset": "assets/classic-matcha-chiffon-cake.webp",
+    "width": 1200,
+    "height": 1200,
+    "alt": "Green matcha chiffon ring cake with a slice removed."
+   }
+  },
+  {
+   "filename": "matcha-swiss-roll-cake.html",
+   "site": "Sift & Simmer",
+   "source_url": "https://www.siftandsimmer.com/matcha-swiss-roll-cake/",
+   "title": "Matcha Swiss Roll Cake",
+   "authors": [
+    "Michelle"
+   ],
+   "description": "This Matcha Swiss Roll Cake is a delicate, light, soft cake that is flavored with green tea. It is rolled and filled with whipped cream and fresh strawberries to create a delicious and beautiful dessert.",
+   "ingredient_groups": [
+    {
+     "name": "Matcha cake:",
+     "items": [
+      "3 egg whites room temperature",
+      "¼ teaspoon cream of tartar",
+      "60 g granulated sugar divided",
+      "3 egg yolks",
+      "10 g matcha powder sifted",
+      "30 ml whole milk",
+      "30 ml vegetable oil",
+      "1 teaspoon vanilla extract",
+      "50 g cake flour sifted"
+     ]
+    },
+    {
+     "name": "Cream filling:",
+     "items": [
+      "125 ml heavy whipping cream (36% milkfat) chilled",
+      "2 teaspoon powdered sugar or to your taste",
+      "1 teaspoon vanilla extract",
+      "8-10 fresh strawberries cut in half (optional, depending on size)"
+     ]
+    }
+   ],
+   "method_groups": [
+    {
+     "name": "For key visual process photos, refer to the body of the blog post.",
+     "steps": []
+    },
+    {
+     "name": "Make the cake:",
+     "steps": [
+      "Preheat oven to 375°F/191°C.",
+      "Prepare a 9\" by 13\" baking sheet pan by lining it with parchment paper. Set aside.",
+      "In the bowl of a stand mixer fitted with a whisk attachment, add in the egg whites and begin whipping on medium-low speed until foamy.",
+      "Add in cream of tartar, and gradually increase the speed.",
+      "Gradually add in 30g granulated sugar, and continue whipping until the egg white meringue reaches soft peaks. Set aside.",
+      "In a large bowl, add in the egg yolks, remaining 30g granulated sugar, matcha powder, milk, vegetable oil, and vanilla extract.",
+      "Whisk until combined.",
+      "Sift in cake flour and stir or whisk until just incorporated.",
+      "Take about ⅓rd of the whipped egg white meringue and fold it into the matcha egg yolk mixture to lighten using a spatula.",
+      "Continue folding in the egg whites in ⅓rd additions, until all incorporated into the batter.",
+      "Pour batter into the prepared baking tray.",
+      "Give the tray a few taps on the counter to release any trapped air bubbles.",
+      "Smooth the surface with an offset spatula.",
+      "Bake at 375°F/191°C for 13-15 minutes, or until the top of the cake is springy and dry to the touch.",
+      "Remove the cake and bang the tray on the counter to prevent the cake from shrinking.",
+      "Transfer the cake to a wire rack to cool (not completely), and peel off the parchment paper."
+     ]
+    },
+    {
+     "name": "Make the whipped cream:",
+     "steps": [
+      "In a bowl, combine cold heavy cream with powdered sugar and vanilla extract.",
+      "Whip with a whisk until it reaches stiff peaks."
+     ]
+    },
+    {
+     "name": "Assemble:",
+     "steps": [
+      "Carefully transfer the cake to a clean piece of parchment paper.",
+      "Tip: For the exterior of the cake to appear green, it's best to roll the cake with the skin side (brown side) facing up.",
+      "Spread an even layer of whipped cream over the surface of the cake.",
+      "Add a row of strawberries on top of the cream at one end of the cake.",
+      "Using the parchment paper, gently roll the cake with the strawberries and cream, ending with the cake seam side down.",
+      "Wrap the cake up and place into the fridge to chill and firm up.",
+      "Slice with a sharp serrated knife and serve."
+     ]
+    }
+   ],
+   "notes": [],
+   "yield": "8",
+   "prep_time": "20 minutes",
+   "cook_time": "13 minutes",
+   "total_time": "2 hours 33 minutes",
+   "image": {
+    "asset": "assets/matcha-swiss-roll-cake.webp",
+    "width": 1200,
+    "height": 1200,
+    "alt": "Green matcha Swiss roll with white cream and a strawberry center."
+   }
+  },
+  {
+   "filename": "matcha-mille-crepe-cake.html",
+   "site": "Sift & Simmer",
+   "source_url": "https://www.siftandsimmer.com/matcha-mille-crepe-cake/",
+   "title": "Matcha Mille Crepe Cake",
+   "authors": [
+    "Michelle"
+   ],
+   "description": "This Matcha Mille Crepe Cake is a showstopper dessert featuring over 20 layers of paper-thin green tea crepes layered between lightly sweetened whipped cream, and a surprise layer of fresh strawberry.",
+   "ingredient_groups": [
+    {
+     "name": "For the matcha crepes:",
+     "items": [
+      "330 ml whole milk",
+      "40 ml water",
+      "3 large eggs about 160ml",
+      "45 ml melted unsalted butter or vegetable oil",
+      "200 g all-purpose flour",
+      "⅛ teaspoon sea salt",
+      "45 g granulated sugar",
+      "2 teaspoon vanilla extract",
+      "12 g matcha"
+     ]
+    },
+    {
+     "name": "For the whipped cream:",
+     "items": [
+      "250 ml heavy whipping cream chilled, at least 36% milkfat (MF)",
+      "1 tablespoon powdered sugar",
+      "1 teaspoon vanilla extract"
+     ]
+    },
+    {
+     "name": "For the strawberry layer: (optional)",
+     "items": [
+      "6-8 fresh strawberries (depending on size) sliced thinly"
+     ]
+    }
+   ],
+   "method_groups": [
+    {
+     "name": "For key visual process photos, refer to the body of the blog post.",
+     "steps": []
+    },
+    {
+     "name": "Prepare matcha crepe batter:",
+     "steps": [
+      "Combine all ingredients in a blender and blend for about 1 minute until smooth.",
+      "Pour the batter into a measuring cup or mixing bowl and place into the fridge to rest, at least 30 minutes, or longer."
+     ]
+    },
+    {
+     "name": "Make the crepes:",
+     "steps": [
+      "Remove crepe batter from the fridge and give it a stir.",
+      "Heat up a frying pan over medium-low heat.",
+      "Lightly grease with 1 teaspoon of vegetable oil and wipe off any excess oil with paper towel.",
+      "Using a ¼ C measuring cup, scoop the batter and pour about 2 tablespoon (half the cup) into the frying pan (I used an 6\" frying pan), tilting it so the entire surface is coated with a thin layer of batter.",
+      "Let it cook for about 2 minutes on one side, and then flip and cook for another 30 seconds on the second side.",
+      "Remove the matcha crepe and place onto a cooling rack to cool completely.",
+      "Repeat with the remainder of the crepe batter."
+     ]
+    },
+    {
+     "name": "Make the whipped cream:",
+     "steps": [
+      "Combine the heavy whipping cream, powdered sugar and vanilla extract in a large bowl.",
+      "Whip the cream with a whisk until it reaches stiff peaks.",
+      "Store whipped cream in the fridge until ready to assemble."
+     ]
+    },
+    {
+     "name": "Assemble the matcha crepe cake:",
+     "steps": [
+      "Place a matcha crepe onto a cake board.",
+      "Add a dollop of whipped cream and spread it evenly over the crepe with an offset spatula.",
+      "Place another matcha crepe on top and repeat the process.",
+      "For the middle strawberry layer, add the matcha crepe, cover with cream, and add thinly sliced strawberries.",
+      "Cover the strawberries with another layer of cream, and place a matcha crepe on top.",
+      "Finish with a matcha crepe on top and a dusting of matcha powder over the surface.",
+      "Decorate with additional whipped cream and strawberries.",
+      "Place into the fridge to firm up, at least 1 hour.",
+      "Slice with a sharp, serrated knife and serve chilled."
+     ]
+    }
+   ],
+   "notes": [
+    "Depending on the size of your crepes, the number of layers may vary."
+   ],
+   "yield": "8",
+   "prep_time": "1 hour",
+   "cook_time": "1 hour",
+   "total_time": "2 hours 30 minutes",
+   "image": {
+    "asset": "assets/matcha-mille-crepe-cake.webp",
+    "width": 1200,
+    "height": 1200,
+    "alt": "Stack of green matcha crepes layered with white cream and strawberries."
+   }
+  },
+  {
+   "filename": "matcha-cotton-cheesecake.html",
+   "site": "Sift & Simmer",
+   "source_url": "https://www.siftandsimmer.com/matcha-cotton-cheesecake/",
+   "title": "Matcha Cotton Cheesecake",
+   "authors": [
+    "Michelle"
+   ],
+   "description": "Matcha-infused Japanese-style light and fluffy cheesecake",
+   "ingredient_groups": [
+    {
+     "name": "",
+     "items": [
+      "10 g cornstarch",
+      "25 g cake flour",
+      "5 g matcha sifted, plus additional for dusting",
+      "100 g cream cheese room temp",
+      "20 g unsalted butter room temp",
+      "85 ml whole milk",
+      "60 g granulated sugar divided",
+      "2 egg yolks",
+      "2 egg whites",
+      "¼ teaspoon cream of tartar or lemon juice"
+     ]
+    }
+   ],
+   "method_groups": [
+    {
+     "name": "",
+     "steps": [
+      "Preheat oven to 350°F/177°C.",
+      "Prepare a 6″ round pan by lining the bottom with aluminum foil – be sure to leave a little extra foil hanging over the sides. Lightly grease the bottom and sides.",
+      "Next, place parchment paper on the bottom and along the circumference of the pan. This will ensure that the cake will be lifted out with ease. Set aside.",
+      "In a bowl, sift together the cornstarch, cake flour and matcha. Set aside.",
+      "Place room temperature cream cheese and butter into a small saucepan and whisk over medium-low heat until softened.",
+      "Add milk and 20g granulated sugar to the cream cheese mixture and whisk over low heat until sugar has dissolved and mixture is smooth.",
+      "Remove from heat and whisk in the egg yolks one at a time.",
+      "Next, fold in the cornstarch, cake flour and matcha mixture until incorporated. Set aside.",
+      "Place egg whites into a stand mixer fitted with a whisk attachment and whip on low speed until foamy bubbles appear.",
+      "Add in the cream of tartar, and continue to whip. Slowly increase the speed and gradually add in the remaining of 40g granulated sugar. Whisk until soft peaks form. (Be careful not to overwhip).",
+      "Gently fold in the whipped egg whites into the cream cheese and cake flour mixture. Take care not to deflate the egg whites too much.",
+      "Pour the mixture into the prepared 6” round pan. Gently tap to release any trapped air bubbles.",
+      "Create a water bath by placing the 6” round pan into another roasting tray and fill the roasting tray with about 1” high of boiling hot water.",
+      "Bake the cheesecake at 350°F/177°C for 15 minutes, and then lower oven temperature to 250°F/121°C and continue baking for another 40 minutes.",
+      "Turn off oven and keep the oven door ajar for about 10 minutes before fully removing it from oven. (This will help ensure that the cake does not collapse too much when it is taken out).",
+      "Let cool for about 5 minutes before removing cheesecake from the pan to cool on a wire rack.",
+      "To serve, sprinkle the top with additional sifted matcha powder and garnish with berries."
+     ]
+    }
+   ],
+   "notes": [
+    "Yield: 1 x 6\" round cake, about 6-8 servings."
+   ],
+   "yield": "8",
+   "prep_time": "20 minutes",
+   "cook_time": "55 minutes",
+   "total_time": "1 hour 15 minutes",
+   "image": {
+    "asset": "assets/matcha-cotton-cheesecake.webp",
+    "width": 682,
+    "height": 1024,
+    "alt": "A slice of pale green matcha cotton cheesecake on a white plate."
+   }
+  },
+  {
+   "filename": "individual-matcha-tiramisu-cups.html",
+   "site": "Sift & Simmer",
+   "source_url": "https://www.siftandsimmer.com/individual-matcha-tiramisu-cups/",
+   "title": "Matcha Tiramisu",
+   "authors": [
+    "Michelle"
+   ],
+   "description": "This Matcha Tiramisu recipe layers matcha green tea-soaked ladyfingers with a light, eggless whipped cream cheese filling. No water bath, no raw eggs, and only 20 minutes of hands-on prep time.",
+   "ingredient_groups": [
+    {
+     "name": "",
+     "items": [
+      "1 pkg (8 oz) cream cheese or mascarpone room temperature",
+      "60 g granulated cane sugar",
+      "1 teaspoon vanilla extract",
+      "125 ml hot boiled water",
+      "2 tablespoon matcha + extra for dusting",
+      "125 ml heavy whipping cream chilled",
+      "1 tablespoon powdered sugar",
+      "15 Italian ladyfinger biscuits"
+     ]
+    }
+   ],
+   "method_groups": [
+    {
+     "name": "Make the cream filling:",
+     "steps": [
+      "Add the softened cream cheese, or mascarpone cheese and granulated sugar to a stand mixer bowl fitted with the paddle attachment.",
+      "Beat until the cream cheese is light and fluffy. Add in the vanilla extract and continue beating until combined. Set aside.",
+      "In a separate bowl, pour in the chilled heavy whipping cream.",
+      "Whisk until bubbles start to form. Add in the powdered icing sugar and continue whisking until it reaches stiff peaks.",
+      "Take about ⅓rd of the whipped cream and fold it into the whipped cream cheese.",
+      "Repeat with the remaining whipped cream until it is all incorporated. Set aside."
+     ]
+    },
+    {
+     "name": "Prepare the matcha tea:",
+     "steps": [
+      "Sift 2 tablespoon of matcha powder into ½ C hot boiled water. Stir until the powder is fully dissolved. Let the tea cool for a few minutes before proceeding.",
+      "Pour the tea into a tall mason jar (I used a 1 C mason jar)."
+     ]
+    },
+    {
+     "name": "Assemble:",
+     "steps": [
+      "Take a ladyfinger biscuit and dip it into the matcha tea, ensuring all sides are coated. Be careful not to soak the biscuit for too long or it will disintegrate.",
+      "Place the soaked ladyfinger onto the bottom of a container (I used a 6\" by 4\" container). Repeat until you have a completed layer on the bottom.",
+      "Divide the cream into 3 portions.",
+      "Layer one batch of cream over top of the ladyfingers. Use an offset spatula to smooth out the cream.",
+      "Repeat and layer with additional soaked ladyfingers and cream.",
+      "Dust the top layer with matcha powder.",
+      "Cover and chill in the fridge for at least 4 hours.",
+      "Slice and serve chilled."
+     ]
+    }
+   ],
+   "notes": [
+    "For more matcha flavor, you can dust each layer with additional matcha before adding the cream."
+   ],
+   "yield": "8",
+   "prep_time": "20 minutes",
+   "cook_time": "",
+   "total_time": "2 hours 20 minutes",
+   "image": {
+    "asset": "assets/individual-matcha-tiramisu-cups.webp",
+    "width": 1200,
+    "height": 1200,
+    "alt": "A portion of green matcha tiramisu with cream filling on a small plate."
+   }
+  },
+  {
+   "filename": "matcha-almond-flour-brownies.html",
+   "site": "Sift & Simmer",
+   "source_url": "https://www.siftandsimmer.com/matcha-almond-flour-brownies/",
+   "title": "Matcha Almond Flour Brownies",
+   "authors": [
+    "Michelle"
+   ],
+   "description": "These small-batch brownies are made with almond flour and matcha and have a delicious nutty texture.",
+   "ingredient_groups": [
+    {
+     "name": "",
+     "items": [
+      "35 g unsalted butter melted",
+      "80 g granulated sugar",
+      "¼ teaspoon sea salt",
+      "½ teaspoon vanilla extract",
+      "1 large egg beaten",
+      "10 g matcha sifted + extra for dusting",
+      "72 g almond flour",
+      "25 g all-purpose flour",
+      "½ teaspoon baking powder"
+     ]
+    }
+   ],
+   "method_groups": [
+    {
+     "name": "",
+     "steps": [
+      "Preheat oven to 350°F/177°C.",
+      "Line a 8\" by 4\" loaf pan with parchment paper.",
+      "In a medium glass bowl, whisk together melted butter, sugar, salt, vanilla, egg and matcha.",
+      "Add in the almond flour, all-purpose flour, and baking powder. Fold until combined.",
+      "Transfer the mixture to the prepared loaf pan.",
+      "Bake at 350°F/177°C for approximately 30-35 minutes, or until a toothpick inserted comes out clean, or with the slightest bit of crumbs clinging to it.",
+      "Remove from oven, let cool in pan for 5 minutes, and transfer to a cooling rack. Cut into 8 squares and dust with additional matcha prior to serving.",
+      "Store in an airtight container for up to 3 days at room temperature."
+     ]
+    }
+   ],
+   "notes": [
+    "Adjust the sweetness and matcha amount to your taste. For 10g, it's about 5 teaspoons of matcha."
+   ],
+   "yield": "8 pcs",
+   "prep_time": "10 minutes",
+   "cook_time": "35 minutes",
+   "total_time": "45 minutes",
+   "image": {
+    "asset": "assets/matcha-almond-flour-brownies.webp",
+    "width": 1200,
+    "height": 1200,
+    "alt": "Three green matcha brownie squares stacked on a white plate."
+   }
+  },
+  {
+   "filename": "small-batch-matcha-white-chocolate-chunk-cookies.html",
+   "site": "Sift & Simmer",
+   "source_url": "https://www.siftandsimmer.com/small-batch-matcha-white-chocolate-chunk-cookies/",
+   "title": "Small Batch Matcha White Chocolate Chunk Cookies (Makes 4 Chewy Cookies)",
+   "authors": [
+    "Michelle"
+   ],
+   "description": "These Small Batch Matcha White Chocolate Chunk Cookies come together in one bowl, bake in under 10 minutes, and yield the perfect amount: just a few cookies. They're fudgy, chewy with lightly crisp edges and ideal for when you're craving something sweet without committing to a full batch.",
+   "ingredient_groups": [
+    {
+     "name": "",
+     "items": [
+      "42 g salted butter melted; if using unsalted butter, add ⅛ teaspoon salt",
+      "40 g brown sugar",
+      "15 g granulated sugar",
+      "1 large egg yolk or ½ large egg (beaten), about 20-22g",
+      "½ teaspoon vanilla extract",
+      "60 g all-purpose flour",
+      "1 ½ - 2 teaspoon matcha powder",
+      "⅛ teaspoon baking soda",
+      "40 g chopped white chocolate white chocolate chunks or chips"
+     ]
+    }
+   ],
+   "method_groups": [
+    {
+     "name": "",
+     "steps": [
+      "Preheat oven to 350°F/177°C.",
+      "Line a baking sheet with parchment paper.",
+      "In a small bowl, whisk together the melted butter, brown sugar, and granulated sugar until smooth and glossy.",
+      "Add the egg yolk and vanilla extract; mix until combined.",
+      "Sift in flour, matcha, and baking soda. Stir until just incorporated.",
+      "Fold in the white chocolate chunks.",
+      "Scoop the dough into 4 portions and arrange on the baking sheet, leaving space in between.",
+      "Bake at 350°F/177°C for 8-10 minutes, or until the edges are set and the centers are still slightly soft.",
+      "Note: for a rippled edge look, remove the cookies halfway through the bake and bang the pan a few times before returning to the oven to continue baking.",
+      "Let cookies cool on the baking sheet for 5 minutes before transferring to a wire rack to completely cool."
+     ]
+    }
+   ],
+   "notes": [
+    "Yield: 4 x 3.25\" cookies; size of cookies will vary depending on the size of your scoop. I used a 3 tablespoon scoop.",
+    "Adjust the amount of matcha powder to your taste."
+   ],
+   "yield": "4",
+   "prep_time": "10 minutes",
+   "cook_time": "10 minutes",
+   "total_time": "20 minutes",
+   "image": {
+    "asset": "assets/small-batch-matcha-white-chocolate-chunk-cookies.webp",
+    "width": 1200,
+    "height": 1200,
+    "alt": "Green matcha cookies studded with white chocolate chunks."
+   }
+  },
+  {
+   "filename": "matcha-madeleines.html",
+   "site": "Chopstick Chronicles",
+   "source_url": "https://www.chopstickchronicles.com/matcha-madeleines/",
+   "title": "Matcha Madeleine 抹茶マドレーヌ",
+   "authors": [
+    "Shihoko Ura"
+   ],
+   "description": "Japanese infused traditional Madeleine recipe with Matcha",
+   "ingredient_groups": [
+    {
+     "name": "",
+     "items": [
+      "2 eggs *1",
+      "60 g sugar",
+      "1 tbs honey *2",
+      "90 g plain flour",
+      "1 tsp baking powder",
+      "1 tbs Matcha powder",
+      "2 tbs almond meal *3",
+      "90 g melted butter",
+      "1 tsp melted butter",
+      "1 - 2 tbs plain flour",
+      "Confectioners sugar to serve"
+     ]
+    }
+   ],
+   "method_groups": [
+    {
+     "name": "",
+     "steps": [
+      "Sift the plain flour, matcha powder, and baking powder, all together and add almond meal.",
+      "Mix the eggs, honey, and sugar all together without airinating the mixture in a separate bowl.",
+      "Add the sifted flour to the egg mixture and stir to combine.",
+      "Add 1/3 of melted butter at a time and mix all together.",
+      "Refrigerate the mixture for at least 2 hours.",
+      "Grease the madeleine tin with melted butter and then flour the tin.",
+      "Preheat the oven to 180 degree celsius and bake it for 15 minutes.",
+      "Remove from the tin and sift some confectioners sugar on top to serve."
+     ]
+    }
+   ],
+   "notes": [
+    "*1 a large egg weighed about 50 g was used.",
+    "*2 equals about 20g",
+    "*3 equals about 10g",
+    "nutritional value is per one madeleine"
+   ],
+   "yield": "9",
+   "prep_time": "10 minutes",
+   "cook_time": "15 minutes",
+   "total_time": "25 minutes",
+   "image": {
+    "asset": "assets/matcha-madeleines.webp",
+    "width": 680,
+    "height": 509,
+    "alt": "Small round matcha madeleines dusted with powdered sugar on a cooling rack."
+   }
+  },
+  {
+   "filename": "baked-matcha-yuzu-olive-oil-doughnuts.html",
+   "site": "Sift & Simmer",
+   "source_url": "https://www.siftandsimmer.com/baked-matcha-yuzu-olive-oil-doughnuts/",
+   "title": "Baked Matcha Yuzu Olive Oil Doughnuts",
+   "authors": [
+    "Michelle"
+   ],
+   "description": "These Matcha Yuzu Olive Oil Doughnuts are light, cakey and aromatic with green tea and a bright citrusy tang.",
+   "ingredient_groups": [
+    {
+     "name": "Matcha doughnuts:",
+     "items": [
+      "1 egg",
+      "30 g granulated sugar",
+      "30 ml Mina Extra Virgin Olive Oil",
+      "100 ml whole milk",
+      "5 ml yuzu juice/extract",
+      "95 g cake flour",
+      "5 g baking powder",
+      "pinch of salt",
+      "5 g matcha"
+     ]
+    },
+    {
+     "name": "Yuzu glaze:",
+     "items": [
+      "30 g yuzu chocolate callets or use white chocolate with a little yuzu juice",
+      "20 g heavy whipping cream"
+     ]
+    }
+   ],
+   "method_groups": [
+    {
+     "name": "Make the doughnuts:",
+     "steps": [
+      "Preheat oven to 350°F.",
+      "In a bowl, beat together the egg and sugar. Whisk in the olive oil, milk and yuzu juice together.",
+      "Sift in the cake flour, baking powder, sea salt and matcha powder.",
+      "Mix with a spatula until the batter is combined.",
+      "Divide the mixture into a 6-cavity doughnut mold.",
+      "Bake the doughnuts at 350°F for 12-13 minutes, or until a toothpick inserted comes out clean or just with a few crumbs clinging to it.",
+      "Leave the doughnuts to cool in the pan for 5 minutes before transferring to a cooling rack.",
+      "Let the doughnuts completely cool before glazing."
+     ]
+    },
+    {
+     "name": "Make the glaze:",
+     "steps": [
+      "In a microwave-safe bowl, heat together the yuzu chocolate and heavy cream until the chocolate melts (about 20-30 seconds).",
+      "Stir the mixture and let it cool to thicken. (If your kitchen is warm, you may need to cool the glaze in the fridge).",
+      "Once the glaze is not too runny, dip the surface of the doughnuts (or use an offset spatula to spread the glaze over the top of the doughnuts).",
+      "Serve immediately."
+     ]
+    }
+   ],
+   "notes": [],
+   "yield": "6",
+   "prep_time": "10 minutes",
+   "cook_time": "12 minutes",
+   "total_time": "22 minutes",
+   "image": {
+    "asset": "assets/baked-matcha-yuzu-olive-oil-doughnuts.webp",
+    "width": 960,
+    "height": 1440,
+    "alt": "Green matcha doughnuts with pale icing drizzled over them."
+   }
+  },
+  {
+   "filename": "matcha-brownie-mochi-brochi.html",
+   "site": "Sift & Simmer",
+   "source_url": "https://www.siftandsimmer.com/matcha-brownie-mochi-brochi/",
+   "title": "Easy Matcha Mochi Brownies (Brochi®)",
+   "authors": [
+    "Michelle"
+   ],
+   "description": "An easy recipe for baked matcha green tea mochi brownie (Brochi®). Slightly chewy and full of flavour.",
+   "ingredient_groups": [
+    {
+     "name": "",
+     "items": [
+      "1 C mochiko (glutinous rice flour)",
+      "1 teaspoon baking powder",
+      "pinch of sea salt",
+      "1 tablespoon matcha",
+      "1 large egg",
+      "½ C granulated sugar decrease to ⅓ C if you prefer it less sweet",
+      "2 tablespoon vegetable oil omit the oil if using full-fat coconut milk",
+      "1 C full-fat coconut milk or whole milk"
+     ]
+    }
+   ],
+   "method_groups": [
+    {
+     "name": "",
+     "steps": [
+      "Preheat oven to 350°F/177°C.",
+      "Line 8\" x 8\" square baking pan with parchment paper. (You can use either glass or metal).",
+      "In a large bowl, combine mochiko (glutinous rice flour), baking powder and salt. Sift in matcha powder. Whisk all the dry ingredients to combine.",
+      "In medium glass bowl, whisk together egg, sugar, oil, and coconut milk.",
+      "Pour the wet ingredients over top the dry ingredients.",
+      "Use a spatula and mix until everything is combined and there are no lumps.",
+      "Pour the batter into the prepared pan.",
+      "Tap the pan a few times gently to release any bubbles.",
+      "Place in the centre of the oven and bake at 350°F/177°C for 35-40 minutes, or until a toothpick inserted comes out clean.",
+      "Remove, and let cool on a wire rack.",
+      "Slice into 16 small squares. Dust with additional matcha powder.",
+      "Best enjoyed freshly made. Keep at room temperature in an airtight container for up to 2 days. Do not refrigerate."
+     ]
+    }
+   ],
+   "notes": [
+    "Brochi® is a registered trademark.",
+    "Note 1: Matcha brownie mochi can be kept for up to 2 days at room temperature, if it even lasts that long!",
+    "Note 2: Baking time may vary depending on your oven.",
+    "Note 3: If you like the crunchy exterior crust on the brochi, leave the sugar at ½ C. Decreasing the amount of sugar will affect the formation of the crust.",
+    "Note 4: For thicker brochi, use a smaller pan, or double the recipe."
+   ],
+   "yield": "16",
+   "prep_time": "10 minutes",
+   "cook_time": "40 minutes",
+   "total_time": "50 minutes",
+   "image": {
+    "asset": "assets/matcha-brownie-mochi-brochi.webp",
+    "width": 1200,
+    "height": 1200,
+    "alt": "Green matcha mochi brownie squares stacked on a plate."
+   }
+  },
+  {
+   "filename": "matcha-red-bean-mochi.html",
+   "site": "Sift & Simmer",
+   "source_url": "https://www.siftandsimmer.com/matcha-red-bean-mochi/",
+   "title": "Matcha Red Bean Mochi",
+   "authors": [
+    "Michelle"
+   ],
+   "description": "A sweet, homemade red bean paste encased with chewy, green tea mochi makes for the perfect afternoon treat.",
+   "ingredient_groups": [
+    {
+     "name": "",
+     "items": [
+      "90 g mochiko glutinous rice flour",
+      "15 g granulated sugar",
+      "½ teaspoon matcha",
+      "125 g water",
+      "30 g kinako (roasted soy bean powder) or cooked glutinous rice flour (koh fun)"
+     ]
+    },
+    {
+     "name": "Filling:",
+     "items": [
+      "60 g red bean paste divided into 4 balls, about 15g per ball"
+     ]
+    }
+   ],
+   "method_groups": [
+    {
+     "name": "",
+     "steps": [
+      "Add mochiko flour, sugar, matcha, and water into a shallow microwave-safe bowl. Stir to combine. Cover with a lid.",
+      "Microwave in 1-minute intervals, stopping after each minute to stir. Repeat for another 1-2 minutes, for a total for 2-3 minutes total cook time (depending on the power of your microwave). Cooked mochi dough will be translucent.",
+      "Stir with a silicone spatula and divide into 4 equal portions.",
+      "Liberally dust a silicone mat with a little kinako soy bean powder or koh fun.",
+      "Take one portion of mochi dough and place it onto the mat. Use a spatula to flatten it into a round circle. (Carefully use your fingers dipped in water to help flatten).",
+      "Place a red bean filling on top of the mochi dough and pinch to seal the edges. Gently shape the mochi so it's round and dust with kinako soy bean powder.",
+      "Place the mochi seam-side down onto a muffin liner.",
+      "Repeat with the remainder."
+     ]
+    }
+   ],
+   "notes": [
+    "Mochi is best enjoyed on the same day it is made. Do not refrigerate mochi."
+   ],
+   "yield": "4",
+   "prep_time": "15 minutes",
+   "cook_time": "3 minutes",
+   "total_time": "18 minutes",
+   "image": {
+    "asset": "assets/matcha-red-bean-mochi.webp",
+    "width": 960,
+    "height": 1440,
+    "alt": "Round green matcha mochi with red bean filling visible in a cut piece."
+   }
+  },
+  {
+   "filename": "warabi-mochi.html",
+   "site": "Chopstick Chronicles",
+   "source_url": "https://www.chopstickchronicles.com/warabi-mochi/",
+   "title": "Warabi Mochi わらび餅",
+   "authors": [
+    "Shihoko | Chopstick Chronicles"
+   ],
+   "description": "Warabi mochi is a popular Japanese confectionary with a squishy soft texture and a unique nutty and sweet flavour with Kinako soybean powder. It's delicious and chilled making it perfect for the summer season!",
+   "ingredient_groups": [
+    {
+     "name": "",
+     "items": [
+      "40 g Warabimochiko *1",
+      "20 g sugar",
+      "200 ml water",
+      "¼ cup kinako soybean powder *2",
+      "1 tbsp kuromitsu for topping"
+     ]
+    }
+   ],
+   "method_groups": [
+    {
+     "name": "",
+     "steps": [
+      "Place warabimochiko and sugar in a mixing bowl and add water little by little and mix well with a spatula to dissolve.",
+      "Strain the mixture through a strainer and transfer to a saucepan.",
+      "Heat the saucepan over medium heat while stirring with a wooden spatula continually.",
+      "Reduce heat to low and continue kneading until the dough becomes transparent and glossy.",
+      "When it is all transparent, put the dough onto a wet bat and let it cool at room temperature.",
+      "Chill in the refrigerator for 30 minutes before serving.",
+      "When the warabiimochi dough has cooled appropriately, prepare a separate tray and sprinkle kinako soybean flour.",
+      "Place the cooled warabimochi on there and cut it to bite size pieces and sprinkle more soybean flour all over.",
+      "Serve warabimochi on a small plate and pour Kuromitsu to your liking."
+     ]
+    }
+   ],
+   "notes": [
+    "*1 I used warabi ko which contains 85% sweet potato starch, 10% arrowroot starch, and 5% hon warabi starch.",
+    "*2 When Kinako is used for sweets, sugar is usually added. However Warabi mochi already contains sugars so you don’t need to add sugar to Kinako powder.",
+    "If you want to try something other than the classic combination of kinako and kuromitsu, among the most popular variations for warabi mochi are matcha and milk. These variations offer a unique twist and a different flavour experience.",
+    "What makes warabi mochi truly special is its versatility in serving options. It can be enjoyed on its own as a simple yet satisfying snack or paired with various toppings. It is commonly served with Kinako soybean powder or kuromitsu (黒蜜 in Japanese) but other options include azuki bean paste, matcha powder, or fresh fruits like strawberries or mangoes."
+   ],
+   "yield": "1",
+   "prep_time": "",
+   "cook_time": "10 minutes",
+   "total_time": "40 minutes",
+   "image": {
+    "asset": "assets/warabi-mochi.webp",
+    "width": 1200,
+    "height": 1200,
+    "alt": "Pale kinako-coated warabi mochi pieces drizzled with dark syrup."
+   }
+  },
+  {
+   "filename": "matcha-ice-cream.html",
+   "site": "Sift & Simmer",
+   "source_url": "https://www.siftandsimmer.com/matcha-ice-cream/",
+   "title": "No-Churn Matcha Ice Cream",
+   "authors": [
+    "Michelle"
+   ],
+   "description": "An easy recipe for No-Churn Matcha Ice Cream, with no fancy equipment needed. Rich and creamy, with robust matcha flavour.",
+   "ingredient_groups": [
+    {
+     "name": "",
+     "items": [
+      "240 ml heavy whipping cream cold",
+      "4 teaspoon matcha sifted",
+      "100 ml sweetened condensed milk",
+      "1.5 tsp vanilla extract alcohol-based"
+     ]
+    }
+   ],
+   "method_groups": [
+    {
+     "name": "",
+     "steps": [
+      "Chill a stand mixing bowl in the fridge for 20 minutes.",
+      "In a medium bowl, combine together the condensed milk and vanilla extract.",
+      "Pour the cold heavy whipping cream into a bowl of a stand mixer fitted with the whisk attachment. Sift in the matcha powder. Start whipping on slow speed and gradually increase the speed until soft peaks.",
+      "Continue to whisk until almost stiff peaks.",
+      "Remove about ⅓rd of the whipped cream and add it to the condensed milk. Use a spatula to fold in the whipped cream to lighten up the mixture.",
+      "Add the lightened condensed milk back into the remaining of whipped cream and use a whisk to fold the mixture together until homogeneous.",
+      "Transfer the mixture into clean pint-sized jars. Gently tap to release any bubbles.",
+      "Place into the freezer for at least 2 hours for soft-serve consistency, and 6 hours for hard ice cream.",
+      "Scoop and serve in a bowl or in a cone."
+     ]
+    }
+   ],
+   "notes": [
+    "Yield: appx 1 ½ pints; anywhere from 4-8 servings."
+   ],
+   "yield": "8",
+   "prep_time": "20 mins",
+   "cook_time": "",
+   "total_time": "6 hrs 15 mins",
+   "image": {
+    "asset": "assets/matcha-ice-cream.webp",
+    "width": 960,
+    "height": 1440,
+    "alt": "Green matcha ice cream scoops in a dark bowl."
+   }
+  },
+  {
+   "filename": "matcha-chia-seed-pudding-sift-and-simmer.html",
+   "site": "Sift & Simmer",
+   "source_url": "https://www.siftandsimmer.com/matcha-chia-seed-pudding/",
+   "title": "Matcha Chia Seed Pudding",
+   "authors": [
+    "Michelle"
+   ],
+   "description": "This recipe for Matcha Chia Seed Pudding gives you a delicious green tea boost that is perfect for mornings. A few ingredients and you've got a delicious and nutritious snack or breakfast.",
+   "ingredient_groups": [
+    {
+     "name": "",
+     "items": [
+      "2 tablespoon chia seeds",
+      "½ C milk or non-dairy alternative of your choice",
+      "2 teaspoon matcha"
+     ]
+    },
+    {
+     "name": "Optional:",
+     "items": [
+      "¼ teaspoon vanilla extract",
+      "1-2 tablespoon honey, maple syrup, agave (sweetener)"
+     ]
+    }
+   ],
+   "method_groups": [
+    {
+     "name": "",
+     "steps": [
+      "Add chia seeds, milk, and matcha into a jar.",
+      "If adding vanilla extract and sweetener, add it in.",
+      "Give everything a stir with a spoon (or add a lid and gently shake).",
+      "Cover and place into the fridge overnight (or at least 20 minutes)",
+      "Give it a stir and add in your favourite toppings, such as fruit, nuts, seeds."
+     ]
+    }
+   ],
+   "notes": [],
+   "yield": "2",
+   "prep_time": "5 mins",
+   "cook_time": "",
+   "total_time": "25 mins",
+   "image": {
+    "asset": "assets/matcha-chia-seed-pudding-sift-and-simmer.webp",
+    "width": 1200,
+    "height": 1200,
+    "alt": "Layered green matcha chia pudding and white cream topped with strawberries."
+   }
+  },
+  {
+   "filename": "matcha-kit-kat-bars-copycat-recipe.html",
+   "site": "Sift & Simmer",
+   "source_url": "https://www.siftandsimmer.com/matcha-kit-kat-bars-copycat-recipe/",
+   "title": "Matcha Kit Kat Bars (Copycat Recipe)",
+   "authors": [
+    "Michelle"
+   ],
+   "description": "This copycat recipe for Homemade Matcha Kit Kat Bars features layers of light vanilla wafers coated with matcha green tea chocolate.",
+   "ingredient_groups": [
+    {
+     "name": "",
+     "items": [
+      "2 vanilla wafers",
+      "60 g white chocolate, chopped melted",
+      "1 ml coconut oil",
+      "1 tablespoon matcha powder sifted"
+     ]
+    }
+   ],
+   "method_groups": [
+    {
+     "name": "",
+     "steps": [
+      "Cut the 2 vanilla wafers in half lengthwise so you have 4 \"finger\" pieces.",
+      "In a microwave-safe bowl, heat the white chocolate in 20-30 second increments until melted.",
+      "Stir in the coconut oil and matcha powder until well combined.",
+      "Use an offset spatula to coat the surface of the vanilla wafer \"fingers\" (this will now be the \"bottom\") with the matcha chocolate and repeat with the remainder.",
+      "Place into the freezer or fridge for the matcha chocolate to set.",
+      "Once set, flip the vanilla wafer \"fingers\" so the matcha chocolate side is on the bottom.",
+      "Use an offset spatula to coat the surface and sides of the vanilla wafer with the remaining matcha chocolate. (You may need to rewarm the chocolate to ensure a smooth coating).",
+      "Pop the tray back into the freeze or fridge for the chocolate to set, about 5-10 minutes.",
+      "To join the two matcha Kit Kats together, add a bit of matcha chocolate to the bottom of the Kit Kat fingers and \"glue\" together.",
+      "Once the matcha Kit Kats have set, break off a piece and enjoy!"
+     ]
+    }
+   ],
+   "notes": [
+    "Yields 4 Matcha Kit Kat \"fingers.\""
+   ],
+   "yield": "2",
+   "prep_time": "10 mins",
+   "cook_time": "1 min",
+   "total_time": "21 mins",
+   "image": {
+    "asset": "assets/matcha-kit-kat-bars-copycat-recipe.webp",
+    "width": 1200,
+    "height": 1200,
+    "alt": "Green matcha-coated wafer bars stacked on a small plate."
+   }
+  },
+  {
+   "filename": "matcha-tart.html",
+   "site": "Sift & Simmer",
+   "source_url": "https://www.siftandsimmer.com/matcha-tart/",
+   "title": "Matcha Tart",
+   "authors": [
+    "Michelle"
+   ],
+   "description": "This festive Matcha Tart features an all-butter crust filled with a silky delicious green tea custard, topped with whipped cream.",
+   "ingredient_groups": [
+    {
+     "name": "Crust:",
+     "items": [
+      "120 g all-purpose flour",
+      "15 g granulated cane sugar",
+      "84 g salted butter cold",
+      "45 ml ice cold water"
+     ]
+    },
+    {
+     "name": "Matcha custard filling:",
+     "items": [
+      "250 ml whole milk",
+      "125 ml heavy cream 36% milkfat",
+      "3 egg yolks",
+      "50 g granulated sugar",
+      "15 g all-purpose flour",
+      "9 g cornstarch",
+      "15 g matcha",
+      "pinch sea salt",
+      "½ teaspoon vanilla extract"
+     ]
+    }
+   ],
+   "method_groups": [
+    {
+     "name": "Make the crust:",
+     "steps": [
+      "Add flour, sugar, and butter into a food processor.",
+      "Pulse intermittently until the mixture reaches the size of small peas.",
+      "Gradually add in the ice water one tablespoon at a time while pulsing. Stop when the dough roughly comes together. Be sure not to overwork the dough. (You may or may not need all the water, depending on the humidity of the flour).",
+      "Dump the dough contents onto a large piece of parchment paper and press together to form a disc of dough.",
+      "Wrap the dough up with plastic wrap and place into the refrigerator for 1 hour to chill.",
+      "Preheat oven to 400°F/204°C.",
+      "Remove the dough from the refrigerator.",
+      "Lightly flour your work surface and rolling pin and roll the dough to a thickness of about ⅛\". (Note: if the dough is too stiff, let it rest at room temperature for 15 minutes).",
+      "Transfer the rolled out dough to a tart pan with a removable bottom.",
+      "Press in the dough on the bottom and up along the sides so it's even.",
+      "Place the crust into the freezer for 15 minutes to chill. Chilling helps prevent too much shrinkage when it gets baked.",
+      "When ready to bake, remove tart from the freezer.",
+      "Prick the dough with the tines of a fork.",
+      "Place a crumpled piece of parchment paper on top of the tart dough and add pie weights on top of the parchment (or use dried beans, rice, etc).",
+      "Bake at 400°F/204°C for 15 mins.",
+      "Remove the parchment paper and pie weights from the tart, and continue baking for another 15 mins.",
+      "Remove from oven and let it cool completely before filling."
+     ]
+    },
+    {
+     "name": "Make the matcha custard:",
+     "steps": [
+      "Combine the whole milk and heavy cream in a small saucepan and heat over medium-low heat until scalding hot.",
+      "In a heat-safe bowl, whisk together the egg yolks, sugar, flour, cornstarch, matcha, sea salt and vanilla extract, until smooth.",
+      "While whisking the egg mixture, gradually drizzle in the warmed milk to bring it up to temperature (this is known as tempering).",
+      "When all the warmed milk and cream has been added to the eggs, pour the mixture back into the saucepan and continue to whisk until it begins to thicken, about 3-5 minutes over medium-low heat.",
+      "Once thickened, remove from heat and chill over an ice bath.",
+      "When the mixture is no longer warm, transfer to a clean bowl and place a piece of plastic wrap over top of the surface (to prevent a skin from forming).",
+      "Chill in the refrigerator until ready to use."
+     ]
+    },
+    {
+     "name": "Assemble:",
+     "steps": [
+      "Spread the matcha custard filling into the cooled tart crust.",
+      "Chill for a minimum of 2 hours to let the custard set.",
+      "Top with whipped cream and sugared cranberries (optional).",
+      "Use a sharp serrated knife to slice and serve chilled."
+     ]
+    }
+   ],
+   "notes": [],
+   "yield": "8",
+   "prep_time": "1 hr",
+   "cook_time": "45 mins",
+   "total_time": "3 hrs 45 mins",
+   "image": {
+    "asset": "assets/matcha-tart.webp",
+    "width": 1200,
+    "height": 1200,
+    "alt": "Round green matcha tart decorated with cream and flowers, with a slice marked."
+   }
+  },
+  {
+   "filename": "matcha-cream-puffs-choux-au-craquelin.html",
+   "site": "Sift & Simmer",
+   "source_url": "https://www.siftandsimmer.com/matcha-cream-puffs-choux-au-craquelin/",
+   "title": "Matcha Cream Puffs (Choux au craquelin)",
+   "authors": [
+    "Michelle"
+   ],
+   "description": "Whipped cream and matcha meet together in these Matcha Cream Puffs (Choux au Craquelin) with a sugary and crackly cookie topping.",
+   "ingredient_groups": [
+    {
+     "name": "Craquelin",
+     "items": [
+      "5 tablespoon unsalted butter room temperature",
+      "5 tablespoon all-purpose flour",
+      "2 tablespoon granulated cane sugar"
+     ]
+    },
+    {
+     "name": "Cream Puffs",
+     "items": [
+      "½ C water",
+      "½ C salted butter",
+      "1 teaspoon granulated cane sugar",
+      "½ C all-purpose flour",
+      "2 eggs lightly beaten"
+     ]
+    },
+    {
+     "name": "Matcha Pastry Cream",
+     "items": [
+      "¾ C whole milk divided",
+      "2 tablespoon heavy whipping cream (36% MF or higher)",
+      "2 egg yolks",
+      "2 teaspoon Aiya Culinary Grade Matcha sifted",
+      "6 tablespoon granulated sugar",
+      "pinch salt",
+      "1 tablespoon cornstarch",
+      "½ tablespoon all-purpose flour",
+      "¼ teaspoon vanilla extract"
+     ]
+    },
+    {
+     "name": "Garnish:",
+     "items": [
+      "2 C whipped cream save some aside if you want to have two-toned cream",
+      "1 teaspoon powdered sugar",
+      "¼ teaspoon Aiya Culinary Grade Matcha sifted"
+     ]
+    }
+   ],
+   "method_groups": [
+    {
+     "name": "Craquelin:",
+     "steps": [
+      "To make the craquelin, cream together the butter, flour and sugar in a bowl until it forms a dough. Shape into a ball and place into the fridge for 15 minutes.",
+      "Remove the dough from the fridge and use a rolling pin to roll the dough out to a thickness of about ⅛.\"",
+      "Use a round 2\" cookie cutter and cut out discs. Place the cut out discs onto a sheet of parchment paper and place into the freezer until ready to use. You should get approximately 8-10 discs, depending on how large your cutter is."
+     ]
+    },
+    {
+     "name": "Cream Puffs:",
+     "steps": [
+      "Prepare a large 12\" by 17\" baking sheet by lining it with parchment paper. Set aside.",
+      "Preheat oven to 400°F/204°C.",
+      "In a small pot, add in the water, butter, sugar and bring to a boil over medium high heat. Add in the flour and reduce the heat. Stir the mixture vigorously with a wooden spoon until it forms a ball of dough, about 4-5 minutes. Remove from heat.",
+      "Using a stand mixer with a paddle attachment fitted, transfer the dough into the mixer and turn it on on low speed. This will help cool down the dough before adding the eggs.",
+      "Once the dough is lukewarm, gradually add in the lightly beaten egg in a few additions, but be careful not to add too much egg.",
+      "The dough will look curdled between additions, but don't worry, it will absorb the egg. Scrape down the bowl periodically. To check if you've added enough egg, pull up the paddle from the mixture -- if the mixture hanging down from the paddle forms a \"v,\" it's ready. The dough will be shiny and glossy.",
+      "Transfer the choux dough to a large piping bag, fitted with a round tip.",
+      "Pipe round dollops about 1\" in diameter and 1\" in height on the prepared baking sheet and leave a few inches in between each dollop. Repeat until all the dough is used up.",
+      "Grab a small dish with a little water and wet the tip of your finger to dab down any pointed tops in the choux dough.",
+      "Place a frozen craquelin disc on top of each choux dough mound.",
+      "Bake at 400°F/204°C for 10 minutes. Lower to 350°F/177°C and bake for another 25-30 minutes.",
+      "Remove puffs from the oven and cut off the tops using a sharp serrated knife. Place them back into the oven with the door slightly ajar and the oven turned off for about 15 minutes.",
+      "Remove puffs from oven and let cool on a rack. Cream puffs at this point in time can be sealed in an airtight container for up to 3 days at room temperature if not using right away."
+     ]
+    },
+    {
+     "name": "Make the matcha pastry cream:",
+     "steps": [
+      "In a small saucepan, bring ½ C milk and 2 tablespoon heavy whipping cream to a simmer over medium heat.",
+      "In a bowl, beat together the egg yolks, ¼ C milk, matcha, sugar, salt and add in the cornstarch and flour. Whisk to combine.",
+      "Temper the egg yolk mixture with the warmed milk and cream by slowly adding some of the hot liquid into the egg mixture while constantly whisking.",
+      "Add the warmed egg mixture back into the sauce pan and cook until thickened. (A way to tell if the pastry cream is thick enough is by running your finger along the back of the spoon to see if a \"line\" holds).",
+      "Remove from heat and add in the vanilla extract.",
+      "Let pastry cream cool and place a piece of parchment over top of the bowl. Cover with plastic wrap and refrigerate until ready to use."
+     ]
+    },
+    {
+     "name": "To assemble:",
+     "steps": [
+      "To make whipped cream, add 2 C heavy whipping cream (at least 36% milk fat) into a chilled large glass bowl. Add 1 teaspoon powdered sugar and whip until soft peaks form.",
+      "Remove pastry cream from the fridge. To lighten the matcha pastry cream, fold in 2 C of the whipped cream.",
+      "Transfer the matcha pastry cream to a piping bag and pipe into the cavity of each cream puff. Pipe whipped cream on top of the matcha pastry cream (if desired). Top with its \"hat.\" Dust with additional matcha on top.",
+      "Serve immediately."
+     ]
+    }
+   ],
+   "notes": [
+    "Note: Non-filled cream puffs may be stored in an airtight container and reheated at 350F for 5-8 minutes to crisp up slightly. Filled cream puffs may be stored in the refrigerator for up to 1 day."
+   ],
+   "yield": "10",
+   "prep_time": "1 hr",
+   "cook_time": "1 hr",
+   "total_time": "2 hrs",
+   "image": {
+    "asset": "assets/matcha-cream-puffs-choux-au-craquelin.webp",
+    "width": 960,
+    "height": 1440,
+    "alt": "Small cream puffs filled with pale green matcha cream."
+   }
+  },
+  {
+   "filename": "matcha-bingsu-green-tea-shaved-ice-dessert.html",
+   "site": "Sift & Simmer",
+   "source_url": "https://www.siftandsimmer.com/matcha-bingsu-green-tea-shaved-ice-dessert/",
+   "title": "Matcha Bingsu (Green Tea Shaved Ice Dessert)",
+   "authors": [
+    "Michelle"
+   ],
+   "description": "Matcha Bingsu is a refreshing way to cool down on a hot day. It is a light and fluffy shaved ice flavoured with matcha green tea, paired with red beans, chewy mochi, sweetened with condensed milk.",
+   "ingredient_groups": [
+    {
+     "name": "Matcha ice:",
+     "items": [
+      "¾ C water cooled to 80°C/176°F",
+      "1-2 teaspoon matcha powder to your taste"
+     ]
+    },
+    {
+     "name": "Toppings:",
+     "items": [
+      "dango (chewy glutinous rice dumplings)",
+      "cooked red adzuki beans",
+      "condensed milk to your taste"
+     ]
+    }
+   ],
+   "method_groups": [
+    {
+     "name": "Make the matcha ice block:",
+     "steps": [
+      "Add matcha powder to a glass/jar/bowl.",
+      "Pour the cooled boiled water over the matcha.",
+      "Whisk the matcha until frothed.",
+      "Let it cool.",
+      "Transfer the cooled matcha to a freezer-safe container or ice molds (I used the molds that the ice shaver came with) and freeze until solid."
+     ]
+    },
+    {
+     "name": "Shave the ice:",
+     "steps": [
+      "Remove the frozen matcha block and let it sit at room temperature for about 10 minutes.",
+      "Place the matcha ice block into the ice shaver.",
+      "Shave the matcha ice into a chilled bowl, according to the ice shaver manufacturer's directions.",
+      "Serve immediately with your choice of toppings and condensed milk."
+     ]
+    }
+   ],
+   "notes": [],
+   "yield": "1",
+   "prep_time": "5 mins",
+   "cook_time": "",
+   "total_time": "5 mins",
+   "image": {
+    "asset": "assets/matcha-bingsu-green-tea-shaved-ice-dessert.webp",
+    "width": 1200,
+    "height": 1200,
+    "alt": "A bowl of green matcha shaved ice with red beans and round rice dumplings."
+   }
+  },
+  {
+   "filename": "oozy-matcha-tang-yuan.html",
+   "site": "Sift & Simmer",
+   "source_url": "https://www.siftandsimmer.com/oozy-matcha-tang-yuan/",
+   "title": "Oozy Matcha Tang Yuan (Glutinous Rice Balls)",
+   "authors": [
+    "Michelle"
+   ],
+   "description": "A recipe for oozy matcha tang yuan, or matcha glutinous rice balls. Chewy in texture, with an oozy matcha milk jam filling on the inside.",
+   "ingredient_groups": [
+    {
+     "name": "Filling:",
+     "items": [
+      "1 batch Vegan Matcha Green Tea Spread"
+     ]
+    },
+    {
+     "name": "Dough:",
+     "items": [
+      "2 C glutinous rice flour",
+      "1 C hot boiled water"
+     ]
+    }
+   ],
+   "method_groups": [
+    {
+     "name": "Make the matcha green tea filling:",
+     "steps": [
+      "Make the matcha filling a day before you want to make the tang yuan.",
+      "Using a small melon baller, scoop out small portions of Matcha Green Tea Spread and place them onto a plate lined with plastic wrap.",
+      "Put the plate into the freezer for a few hours to solidify the matcha fillings."
+     ]
+    },
+    {
+     "name": "Make the dough:",
+     "steps": [
+      "In a medium mixing bowl, add the glutinous rice flour, make a well, and pour in the hot water in the center.",
+      "Use a silicone spatula or a pair of chopsticks to mix together and form a dough. If the dough appears dry, add 1 tablespoon of water and keep mixing. Use your hands to feel the dough -- it should be able to form a ball without it being sticky. If the dough is too wet, add a little more glutinous rice flour.",
+      "Break off small chunks of dough, about the size of a small golf ball. Roll into a ball, and use your thumb to make an indent.",
+      "Remove the matcha filling from the freezer. Place one of the fillings in the center of the dough ball and enclose, pinching the dough together and roll gently so it forms a round sphere. Place onto a plate lined with plastic wrap. Repeat with the remainder.",
+      "Note: Tang yuan can be frozen at this stage. Place into a freezer-safe container (be sure to leave some space between the spheres or they will stick together) for up to 3 months."
+     ]
+    },
+    {
+     "name": "Cook the tang yuan:",
+     "steps": [
+      "Fill a small pot with water. Bring to a boil over high heat. Gently drop in the tang yuan and let them simmer for 2-3 minutes, until they float to the top. Reduce the heat a little so that they don't explode.",
+      "Carefully scoop out the glutinous rice balls with a slotted spoon and place into a bowl.",
+      "Serve warm with ginger sugar syrup."
+     ]
+    }
+   ],
+   "notes": [
+    "Tang yuan is best served warm. The texture of the glutinous rice balls will become hard when chilled. Reheat in simmering water prior to serving."
+   ],
+   "yield": "18 pcs",
+   "prep_time": "45 mins",
+   "cook_time": "5 mins",
+   "total_time": "50 mins",
+   "image": {
+    "asset": "assets/oozy-matcha-tang-yuan.webp",
+    "width": 960,
+    "height": 1440,
+    "alt": "White tang yuan rice dumplings, one cut to show a green matcha filling."
+   }
+  },
+  {
+   "filename": "mini-pavlova-with-matcha-cream.html",
+   "site": "Sift & Simmer",
+   "source_url": "https://www.siftandsimmer.com/mini-pavlova-with-matcha-cream/",
+   "title": "Mini Pavlova with Matcha Cream",
+   "authors": [
+    "Michelle"
+   ],
+   "description": "These Mini Pavlova with Matcha Cream are a meringue-based dessert with a texture that has a light, crisp exterior and marshmallow-y soft centre. The matcha cream balances out the overall sweetness of the dessert and adds a little earthiness.",
+   "ingredient_groups": [
+    {
+     "name": "Mini Pavlova:",
+     "items": [
+      "70 g granulated sugar",
+      "½ teaspoon cornstarch",
+      "2 (70g) egg whites room temperature",
+      "¼ teaspoon fine sea salt",
+      "⅛ teaspoon cream of tartar or lemon juice/vinegar",
+      "1 teaspoon vanilla extract"
+     ]
+    },
+    {
+     "name": "Matcha Cream:",
+     "items": [
+      "120 ml heavy whipping cream (36% milkfat) chilled",
+      "1 tablespoon matcha or to taste",
+      "1 teaspoon vanilla extract"
+     ]
+    },
+    {
+     "name": "Garnish:",
+     "items": [
+      "fresh fruit of your choice"
+     ]
+    }
+   ],
+   "method_groups": [
+    {
+     "name": "Mini Pavlova:",
+     "steps": [
+      "Preheat oven to 225°F/107°C.",
+      "Combine sugar and cornstarch in a bowl and give it a stir. Set aside.",
+      "In a stand mixer bowl fitted with a whisk attachment (or use an electric hand mixer), add in the room temperature egg whites and sea salt.",
+      "Whip beginning on low speed, until the egg whites become foamy.",
+      "Add in the cream of tartar/lemon juice/vinegar.",
+      "Gradually increase the speed and slowly add in the cornstarch and sugar mixture, about 1 tablespoon in at a time.",
+      "When it reaches soft peaks, add in the vanilla extract.",
+      "Whip until the egg whites become shiny and reach stiff peaks.",
+      "Divide the whipped meringue into 4 mounds onto a large baking sheet lined with parchment paper.",
+      "With the back of a spatula or spoon, add a divot to the centre of each mound.",
+      "Bake the pavlova at 225°F/107°C for 1 hour. Do not open the oven at any point in the baking process.",
+      "Turn off the oven and let the pavlova remain in the oven until fully cool, at least 3 hours.",
+      "When removing the pavlova, they should easily come off the parchment paper and are completely dry to the touch.",
+      "If the pavlova are not completely dry, re-bake them at 220°F/104°C for another 10-15 minutes, until crisp and dry."
+     ]
+    },
+    {
+     "name": "Matcha Cream:",
+     "steps": [
+      "In a bowl, combine chilled heavy cream with matcha powder and vanilla extract.",
+      "Whip with a whisk until medium-firm peaks."
+     ]
+    },
+    {
+     "name": "Assemble:",
+     "steps": [
+      "Dollop matcha cream onto the mini pavlova and garnish with fruit of your choice.",
+      "Serve immediately."
+     ]
+    }
+   ],
+   "notes": [],
+   "yield": "4",
+   "prep_time": "10 mins",
+   "cook_time": "1 hr",
+   "total_time": "3 hrs 10 mins",
+   "image": {
+    "asset": "assets/mini-pavlova-with-matcha-cream.webp",
+    "width": 1200,
+    "height": 1200,
+    "alt": "A mini meringue pavlova topped with green matcha cream and berries."
+   }
+  }
+ ]
+}

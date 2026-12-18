@@ -41,7 +41,7 @@ a { color: var(--matcha); text-decoration-color: var(--matcha); text-underline-o
 
 .masthead { padding: 28px 20px 24px; text-align: center; }
 
-nav { display: flex; justify-content: center; gap: 24px; margin-top: 40px; }
+nav { display: flex; flex-wrap: wrap; justify-content: center; gap: 0 24px; margin-top: 40px; }
 nav a, nav button {
   display: inline-flex;
   align-items: center;
@@ -120,7 +120,7 @@ footer p { margin: 0; padding-top: 20px; border-top: 1px solid var(--border); }
   .intro { margin-top: 48px; padding: 0 20px; }
   .intro p { font-size: 21px; }
   .intro dl div { grid-template-columns: 4.5em 1fr; gap: 12px; }
-  .recipe, .notes, footer { padding-left: 20px; padding-right: 20px; }
+  .recipe, .notes, .index, footer { padding-left: 20px; padding-right: 20px; }
 }
 
 @media print {
@@ -166,3 +166,17 @@ footer p { margin: 0; padding-top: 20px; border-top: 1px solid var(--border); }
   .dessert-nav a:last-child { right: 4px; }
 }
 @media print { .dessert-nav { display: none; } }
+/* Long titles wrap between the 44px arrows instead of under them. */
+.masthead h1 { padding: 0 44px; }
+.masthead h1.long { font-size: 26px; }
+@media (max-width: 480px) { .masthead h1.long { font-size: 21px; } }
+@media print { .masthead h1 { padding: 0; } .masthead h1.long { font-size: 20pt; } }
+
+/* Collected pages: the hero is sized by its own photo's ratio, so the whole photo fits the first screen. */
+.collected .hero { width: min(100% - 40px, 510px, 60vh * var(--photo-ratio)); width: min(100% - 40px, 510px, 60svh * var(--photo-ratio)); }
+.method > p { margin: 24px 0 0; color: var(--muted); font-style: italic; }
+
+/* All recipes index (recipes.html). */
+.index { max-width: 620px; margin: 40px auto 0; padding: 0 40px; box-sizing: content-box; }
+.index li { margin-bottom: 16px; }
+.index span { display: block; color: var(--muted); font-size: 16px; line-height: 1.4; }
