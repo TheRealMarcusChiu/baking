@@ -4,7 +4,7 @@ A single static recipe page: plain HTML and CSS plus one small script, no build 
 
 ## Showcase
 
-The first screen is the title and the whole original cake photograph; the recipe follows directly below, always visible as you scroll. Links to `#recipe` jump to it, and printing includes the full recipe on one page.
+The first screen is the title and the whole original cake photograph; the recipe follows directly below, always visible as you scroll. Links to `#recipe` jump to it, and printing includes the full recipe on one page. Any recipe added later must behave the same way (see `AGENTS.md`).
 
 `showcase.js` tilts the photograph by at most 6° on each axis (plus up to 12 pixels of shift, in 1000px perspective) as a mouse moves across the window, easing back to rest at the center, when the pointer leaves the window, or when the window loses focus. It is a flat photograph turning slightly in CSS perspective, not a 3D model of the cake: no depth map, WebGL, cropping or recoloring. The photo is loaded and shown first; the motion starts only afterwards. It stays still for touch, coarse pointers and reduced-motion settings, and animation frames run only while the photo is settling after pointer movement, never while idle, hidden or scrolled out of view.
 

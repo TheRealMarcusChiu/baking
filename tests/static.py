@@ -187,4 +187,13 @@ for token in ["--background: #0f0c09", "--primary: #ece1cf", "--body: #cdc1ab", 
     assert token in CSS, token
 assert not re.search(r"--(ivory|forest|sage)\b", CSS)
 
+# Every recipe page, current and future (AGENTS.md): always-visible recipe, its link and the print button.
+recipes = {p.name: p.read_text(encoding="utf-8") for p in sorted(ROOT.glob("*.html"))}
+recipes = {name: html for name, html in recipes.items() if 'id="recipe"' in html}
+assert {"index.html", "matcha-cookies.html"} <= recipes.keys(), recipes.keys()
+for name, html in recipes.items():
+    assert "<details" not in html and "<summary" not in html and "View recipe" not in html, f"recipe gate: {name}"
+    assert 'href="#recipe"' in html, f"no #recipe link: {name}"
+    assert "<button" in html and "window.print()" in html, f"no print button: {name}"
+
 print("ok")
