@@ -9,7 +9,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 read = lambda name: (ROOT / name).read_text(encoding="utf-8")
 sha = lambda data: hashlib.sha256(data).hexdigest()
-INDEX, PAGE, CSS = read("index.html"), read("matcha-cookies.html"), read("styles.css")
+PAGE, CSS = read("matcha-cookies.html"), read("styles.css")
 
 SOURCE = "https://justinesnacks.com/matcha-cookies/"
 # Fixture: the current (2026) recipe card of SOURCE, verbatim except the site owner's bake time (source: 10-12 minutes)
@@ -125,15 +125,17 @@ clean = lambda s: " ".join(s.split())
 for name, digest in UNCHANGED.items():
     assert sha((ROOT / name).read_bytes()) == digest, f"changed: {name}"
 
-# Dessert nav: left and right links on each page, both to the other page, named by destination.
-for html, own, other, href in [(INDEX, "Matcha Chiffon Cake", "Matcha Cookies", "matcha-cookies.html"),
-                               (PAGE, "Matcha Cookies", "Matcha Chiffon Cake", "index.html")]:
+# Dessert nav: a ring, → goes cake → cookies → macarons → cake and ← the reverse; links are named by destination.
+RING = [("index.html", "Matcha Chiffon Cake"), ("matcha-cookies.html", "Matcha Cookies"),
+        ("matcha-macarons.html", "Matcha Macarons")]
+for i, (name, own) in enumerate(RING):
+    html = read(name)
+    (prev_href, prev), (next_href, nxt) = RING[i - 1], RING[(i + 1) % len(RING)]
     nav = re.findall(NAV_RE, html, re.S)
     assert len(nav) == 1, own
     assert re.search(r'<header class="masthead">\s*<h1>' + own + r"</h1>\n" + re.escape(nav[0]) + r"</header>", html), own
     links = re.findall(r'<a href="([^"]+)" aria-label="([^"]+)">(.)</a>', nav[0])
-    assert links == [(href, f"Previous dessert: {other}", "←"), (href, f"Next dessert: {other}", "→")], links
-    assert (ROOT / href).is_file()
+    assert links == [(prev_href, f"Previous dessert: {prev}", "←"), (next_href, f"Next dessert: {nxt}", "→")], links
     assert html.index('class="dessert-nav"') < html.index('class="hero"')
 assert re.search(r"\.dessert-nav a \{[^}]*min-width: 44px;[^}]*min-height: 44px;", CSS), "44px dessert nav targets"
 assert re.search(r"@media print \{[^}]*\.dessert-nav \{ display: none; \}", CSS)

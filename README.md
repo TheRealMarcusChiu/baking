@@ -1,6 +1,6 @@
 # Matcha Chiffon Cake
 
-A single static recipe page: plain HTML and CSS plus one small script, no build step, no dependencies, and no third-party requests at runtime.
+Three static recipe pages, matcha chiffon cake (`index.html`), matcha cookies and matcha macarons: plain HTML and CSS plus one small script, no build step, no dependencies, and no third-party requests at runtime. The ← → links beside each title go round the ring: → from cake to cookies to macarons and back to cake, ← the other way.
 
 ## Showcase
 
@@ -32,11 +32,21 @@ Checks the exact recipe text, the asset references, the image dimensions and the
 python3 tests/cookies.py
 ```
 
-Checks `matcha-cookies.html` against the source recipe word for word (apart from the site owner's bake time and portion size), the step photos and their sizes, the ← → dessert links on both pages, the always-visible recipe, and that the photographs, fonts, licenses and favicon are byte-identical.
+Checks `matcha-cookies.html` against the source recipe word for word (apart from the site owner's bake time and portion size), the step photos and their sizes, the ← → dessert ring on all three pages, the always-visible recipe, and that the photographs, fonts, licenses and favicon are byte-identical.
+
+```sh
+python3 tests/macarons.py
+```
+
+Checks `matcha-macarons.html` against the source recipe word for word (both ingredient groups and all eight steps), the summary facts, the single credited photo and its size, the source and author attribution, the ← → links, the always-visible recipe, and that every asset is relative and present.
 
 ## Matcha cookies
 
 `matcha-cookies.html` uses the same showcase pattern and `showcase.js`. Its recipe is Justine Doiron's (Justine Snacks), <https://justinesnacks.com/matcha-cookies/>: the current 2026 recipe card, quoted verbatim except the bake time and portion size, which the site owner changed from 10–12 to 15–17 minutes and from 15 balls of about 85 grams to 50-gram balls (no yield is given), not the 2021 "Old Version" further down that page. `assets/matcha-cookies.webp`, `assets/cookies-wet.webp`, `assets/cookies-dry.webp` and `assets/cookies-dough.webp` are Justine Doiron's photographs from that post, converted to WebP and credited on the page. The site owner authorized using them here; that is not a license to reuse them, and this repository claims no rights to the recipe or the photographs.
+
+## Matcha macarons
+
+`matcha-macarons.html` uses the same showcase pattern and `showcase.js`. Its recipe is by Daiki Nakagawa and Spencer Kombol for Tasty, <https://tasty.co/recipe/matcha-macarons>, quoted verbatim, original wording and typos included. The summary gives only the source's facts: 9 servings, 300˚F (150˚C), a 15-minute bake and up to 1 hour of resting. `assets/matcha-macarons.webp` is Tasty's photograph from that recipe, converted to WebP and credited on the page; this repository claims no rights to the recipe or the photograph.
 
 ## Source faithfulness
 
