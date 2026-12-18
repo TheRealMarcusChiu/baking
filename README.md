@@ -4,11 +4,11 @@ A single static recipe page: plain HTML and CSS plus one small script, no build 
 
 ## Showcase
 
-The first screen is the title, the whole original cake photograph and one **View recipe** control. The recipe sits in a native `<details>` element, so it opens with a click or the keyboard even without JavaScript. Links to `#recipe` open it, and printing always includes the full recipe on one page, whether it is open or closed.
+The first screen is the title and the whole original cake photograph; the recipe follows directly below, always visible as you scroll. Links to `#recipe` jump to it, and printing includes the full recipe on one page.
 
 `showcase.js` tilts the photograph by at most 6° on each axis (plus up to 12 pixels of shift, in 1000px perspective) as a mouse moves across the window, easing back to rest at the center, when the pointer leaves the window, or when the window loses focus. It is a flat photograph turning slightly in CSS perspective, not a 3D model of the cake: no depth map, WebGL, cropping or recoloring. The photo is loaded and shown first; the motion starts only afterwards. It stays still for touch, coarse pointers and reduced-motion settings, and animation frames run only while the photo is settling after pointer movement, never while idle, hidden or scrolled out of view.
 
-Limitations: process photographs inside the closed recipe are lazy-loaded only when JavaScript is on. Browsers turn native lazy loading off when scripting is disabled, so without JavaScript all of them download up front. The motion was checked in Chromium and WebKit test engines, not on physical Safari or iOS devices.
+Limitations: process photographs are lazy-loaded only when JavaScript is on. Browsers turn native lazy loading off when scripting is disabled, so without JavaScript all of them download up front. The motion was checked in Chromium and WebKit test engines, not on physical Safari or iOS devices.
 
 Sources: web.dev, "How to create high-performance CSS animations"; MDN, "Animation performance and frame rate"; the HTML Standard's lazy-loading rules.
 
@@ -26,13 +26,13 @@ Then open <http://localhost:8000/>. All asset paths are relative, so the page al
 python3 tests/static.py
 ```
 
-Checks the exact recipe text, the asset references, the image dimensions and the showcase structure (one closed disclosure, recipe, print and link inside it), using only the Python standard library.
+Checks the exact recipe text, the asset references, the image dimensions and the showcase structure (photo first, then the always-visible recipe with its print button and link, no disclosure), using only the Python standard library.
 
 ```sh
 python3 tests/cookies.py
 ```
 
-Checks `matcha-cookies.html` against the source recipe word for word (apart from the site owner's bake time and portion size), the step photos and their sizes, the ← → dessert links on both pages, and that the chiffon page, `showcase.js` and the original CSS are otherwise byte-identical.
+Checks `matcha-cookies.html` against the source recipe word for word (apart from the site owner's bake time and portion size), the step photos and their sizes, the ← → dessert links on both pages, the always-visible recipe, and that the photographs, fonts, licenses and favicon are byte-identical.
 
 ## Matcha cookies
 

@@ -42,7 +42,7 @@ a { color: var(--matcha); text-decoration-color: var(--matcha); text-underline-o
 .masthead { padding: 28px 20px 24px; text-align: center; }
 
 nav { display: flex; justify-content: center; gap: 24px; margin-top: 40px; }
-nav a, nav button, summary {
+nav a, nav button {
   display: inline-flex;
   align-items: center;
   min-height: 44px;
@@ -56,16 +56,13 @@ nav a, nav button, summary {
   text-decoration-color: var(--matcha);
   text-underline-offset: 4px;
 }
-nav a:hover, nav button:hover, summary:hover { text-decoration-thickness: 2px; }
-a:hover, a:active, nav button:hover, nav button:active, summary:hover { color: var(--primary); }
+nav a:hover, nav button:hover { text-decoration-thickness: 2px; }
+a:hover, a:active, nav button:hover, nav button:active { color: var(--primary); }
 
 /* Width from the viewport height (0.75 = the photo's ratio), so the whole uncropped photo fits the first screen. */
 .hero { margin: 0 auto; width: min(100% - 40px, 510px, 54vh); width: min(100% - 40px, 510px, 54svh); }
 .hero img { display: block; width: 100%; height: auto; }
 .hero figcaption { margin-top: 8px; color: var(--muted); font-size: 16px; line-height: 1.4; text-align: center; }
-
-.recipe-toggle summary { display: flex; justify-content: center; width: max-content; margin: 20px auto 0; list-style: none; }
-.recipe-toggle summary::-webkit-details-marker { display: none; }
 
 .intro { max-width: 620px; margin: 72px auto 0; padding: 0 40px; box-sizing: content-box; }
 .intro p { margin: 0; font-size: 23px; line-height: 1.55; text-align: center; }
@@ -133,7 +130,6 @@ footer p { margin: 0; padding-top: 20px; border-top: 1px solid var(--border); }
   h1, h2, h3, a, strong, .swap { color: #000; }
   a { text-decoration-color: #000; }
   nav, .hero, .intro, .process, footer { display: none; }
-  .recipe-toggle summary { display: none; }
   .masthead { display: block; max-width: none; padding: 0 0 8pt; text-align: left; }
   h1 { font-size: 20pt; }
   h2 { font-size: 14pt; }
@@ -149,10 +145,6 @@ footer p { margin: 0; padding-top: 20px; border-top: 1px solid var(--border); }
   .swap { margin: 4pt 0 0; padding: 0; background: none; font-weight: 700; }
   .notes { max-width: none; margin: 10pt 0 0; padding: 0; box-sizing: border-box; }
   .notes ul { margin-top: 2pt; }
-}
-/* Separate rule: browsers without ::details-content drop only this; showcase.js opens the recipe for print there. */
-@media print {
-  .recipe-toggle::details-content { display: contents; content-visibility: visible; }
 }
 /* Dessert nav, on both pages: absolute beside the title, so the first screen keeps its height for the hero photo. */
 .dessert-nav a {

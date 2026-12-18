@@ -1,17 +1,4 @@
-// Open the recipe for #recipe links, keep print complete, and tilt the hero photo with the pointer.
-const recipe = document.querySelector(".recipe-toggle");
-const openForHash = () => {
-  if (location.hash !== "#recipe") return;
-  recipe.open = true;
-  document.getElementById("recipe").scrollIntoView();
-};
-openForHash();
-addEventListener("hashchange", openForHash);
-
-let openBeforePrint = false;
-addEventListener("beforeprint", () => { openBeforePrint = recipe.open; recipe.open = true; });
-addEventListener("afterprint", () => { recipe.open = openBeforePrint; });
-
+// Tilt the hero photo with the pointer.
 const img = document.querySelector(".hero img");
 const reduced = matchMedia("(prefers-reduced-motion: reduce)");
 const finePointer = matchMedia("(hover: hover) and (pointer: fine)");

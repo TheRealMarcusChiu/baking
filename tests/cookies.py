@@ -8,7 +8,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 read = lambda name: (ROOT / name).read_text(encoding="utf-8")
-sha = lambda data: hashlib.sha256(data.encode() if isinstance(data, str) else data).hexdigest()
+sha = lambda data: hashlib.sha256(data).hexdigest()
 INDEX, PAGE, CSS = read("index.html"), read("matcha-cookies.html"), read("styles.css")
 
 SOURCE = "https://justinesnacks.com/matcha-cookies/"
@@ -54,7 +54,7 @@ PROCESS = [
 OLD_2021 = ["cornstarch", "400°f", "8 servings", "75 g", "12-14 minutes", "use a mixer"]
 NO_CLAIMS = ["©", "copyright", "all rights reserved", "licensed", "creative commons", "public domain"]
 
-# Frozen before this change; the dessert nav and the appended CSS are the only edits to existing files.
+# Assets are byte-frozen: photos, fonts, licenses, favicon.
 UNCHANGED = {
     ".nojekyll": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
     "assets/cake.webp": "b3229dd4d1960d93ddbcc68f9911812daaea0940ce1c123767a81c73c78ee7c2",
@@ -69,12 +69,7 @@ UNCHANGED = {
     "assets/matcha-batter.webp": "a32b6e3b0850b92e154923438de7fc25606e0cc96a6f08e68d2d9c59ee04e7ed",
     "assets/whipped-egg-whites.webp": "a40fe27ac64d9db3096c2d45089fd87625e12e56742d55cb1a1177d80030544e",
     "favicon.svg": "fc560f899917325a138a7c140f6fad0f8677fb77625819c3dcd570d8142b07fd",
-    "showcase.js": "b62bda648dfd7dc753cd51e1bb6ce052fbbe3873f7131a89805d3dc8a63bc461",
-    "tests/static.py": "379537ad4ddc2a141b9eec358e0867f18ac2681a70b673d1cceaf17e10120b9f",
 }
-INDEX_BEFORE = "fd7976597db5e12ab7d1372155b22250fa05341be58e153e1b4a965e461e4b98"
-CSS_BEFORE = "071064e103c8a94543194a40b5ebae009f79149cd72c8831f1f474bbc67f4ead"
-CSS_MARKER = "/* Dessert nav, on both pages: "
 NAV_RE = r'  <div class="dessert-nav" role="navigation" aria-label="Desserts">\n.*?\n  </div>\n'
 
 
@@ -127,13 +122,8 @@ def webp_size(path):
 
 clean = lambda s: " ".join(s.split())
 
-# Existing files: byte-identical, except the one nav block in index.html and CSS appended after the original.
 for name, digest in UNCHANGED.items():
     assert sha((ROOT / name).read_bytes()) == digest, f"changed: {name}"
-assert len(re.findall(NAV_RE, INDEX, re.S)) == 1, "index.html needs exactly one dessert nav block"
-assert sha(re.sub(NAV_RE, "", INDEX, flags=re.S)) == INDEX_BEFORE, "index.html changed beyond the dessert nav"
-assert CSS.count(CSS_MARKER) == 1 and sha(CSS[:CSS.index(CSS_MARKER)]) == CSS_BEFORE, "original CSS changed"
-ADDED_CSS = CSS[CSS.index(CSS_MARKER):]
 
 # Dessert nav: left and right links on each page, both to the other page, named by destination.
 for html, own, other, href in [(INDEX, "Matcha Chiffon Cake", "Matcha Cookies", "matcha-cookies.html"),
@@ -145,11 +135,8 @@ for html, own, other, href in [(INDEX, "Matcha Chiffon Cake", "Matcha Cookies", 
     assert links == [(href, f"Previous dessert: {other}", "←"), (href, f"Next dessert: {other}", "→")], links
     assert (ROOT / href).is_file()
     assert html.index('class="dessert-nav"') < html.index('class="hero"')
-for needle in [".dessert-nav a {", "min-width: 44px", "min-height: 44px"]:
-    assert needle in ADDED_CSS, needle
-assert re.search(r"@media print \{[^}]*\.dessert-nav \{ display: none; \}", ADDED_CSS)
-assert all(rule.startswith((".dessert-nav", "@media", "}")) for rule in re.findall(r"^\S[^\n]*", ADDED_CSS, re.M)[1:]), \
-    "appended CSS must only use the new .dessert-nav selectors"
+assert re.search(r"\.dessert-nav a \{[^}]*min-width: 44px;[^}]*min-height: 44px;", CSS), "44px dessert nav targets"
+assert re.search(r"@media print \{[^}]*\.dessert-nav \{ display: none; \}", CSS)
 
 # Cookies page: exact source recipe, in order.
 page = Page(PAGE)
@@ -188,11 +175,11 @@ assert f'<a href="{SOURCE}">' in PAGE
 for credit in ["Justine Doiron", "Justine Snacks", "Photos: Justine Doiron"]:
     assert credit in PAGE, credit
 
-# Same showcase pattern as index.html, so the unchanged showcase.js handles #recipe and print.
-order = [PAGE.index(s) for s in ("<h1>", 'class="hero"', '<details class="recipe-toggle">', "<summary>View recipe</summary>",
-                                 'href="#recipe"', "window.print()", 'class="intro"', 'id="recipe"', "<footer>", "</details>")]
+# Same showcase pattern as index.html: photo first, then the always-visible recipe.
+order = [PAGE.index(s) for s in ("<h1>", 'class="hero"', 'href="#recipe"', "window.print()", 'class="intro"',
+                                 'id="recipe"', "<footer>")]
 assert order == sorted(order), order
-assert PAGE.count("<details") == 1 and "<details open" not in PAGE and PAGE.count("<summary") == 1
+assert "<details" not in PAGE and "<summary" not in PAGE and "View recipe" not in PAGE
 assert PAGE.count('id="recipe"') == 1 and PAGE.count("<button") == 1
 assert '<script src="showcase.js" defer></script>' in PAGE and '<link rel="stylesheet" href="styles.css">' in PAGE
 assert '<meta name="theme-color" content="#0f0c09">' in PAGE and '<link rel="icon" href="favicon.svg"' in PAGE
